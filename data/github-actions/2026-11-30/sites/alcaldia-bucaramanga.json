@@ -1,0 +1,183 @@
+{
+  "id": "alcaldia-bucaramanga",
+  "name": "Alcaldía de Bucaramanga",
+  "category": "Alcaldía",
+  "url": "https://www.bucaramanga.gov.co/",
+  "audited_at": "2026-12-01T01:18:52+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.bucaramanga.gov.co/",
+      "final_url": "https://www.bucaramanga.gov.co/",
+      "status": 200,
+      "load_ms": 833,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/alcaldia-bucaramanga-desktop.jpg"
+    },
+    {
+      "url": "https://www.bucaramanga.gov.co/accesibilidad/",
+      "final_url": "https://www.bucaramanga.gov.co/accesibilidad/",
+      "status": 200,
+      "load_ms": 620,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.bucaramanga.gov.co/transparencia/tramites/",
+      "final_url": "https://www.bucaramanga.gov.co/transparencia/tramites/",
+      "status": 200,
+      "load_ms": 563,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.bucaramanga.gov.co/",
+      "final_url": "https://www.bucaramanga.gov.co/",
+      "status": 200,
+      "load_ms": 755,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/alcaldia-bucaramanga-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 1156,
+        "lcp_ms": 1517,
+        "tbt_ms": 0,
+        "cls": 0.037,
+        "speed_index_ms": 1474
+      },
+      "performance_runs": [
+        100,
+        100,
+        100
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Los elementos con etiquetas de texto visibles no tienen nombres accesibles que coincidan."
+          }
+        ],
+        "best_practices": [],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 387,
+        "lcp_ms": 519,
+        "tbt_ms": 0,
+        "cls": 0.017,
+        "speed_index_ms": 540
+      },
+      "performance_runs": [
+        100,
+        100,
+        100
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Los elementos con etiquetas de texto visibles no tienen nombres accesibles que coincidan."
+          }
+        ],
+        "best_practices": [],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 0,
+    "cases": 0,
+    "criteria": [],
+    "rules": []
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 100,
+    "mobile": 100,
+    "performance": 100,
+    "best_practices": 100,
+    "seo": 100,
+    "failed_resources": 100,
+    "overall": 100
+  },
+  "light": "verde"
+}
