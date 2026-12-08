@@ -1,0 +1,601 @@
+{
+  "id": "dian",
+  "name": "DIAN",
+  "category": "Entidad nacional",
+  "url": "https://www.dian.gov.co/",
+  "audited_at": "2026-12-08T01:09:13+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.dian.gov.co/",
+      "final_url": "https://www.dian.gov.co/",
+      "status": 200,
+      "load_ms": 3908,
+      "axe": {
+        "score": 72,
+        "violations": [
+          {
+            "rule": "image-alt",
+            "impact": "critical",
+            "criteria": [
+              "1.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+            "help_en": "Images must have alternative text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+            "elements": 21,
+            "examples": [
+              "img[src$=\"Escudo_Colombia.png\"]",
+              "img[src$=\"Logo_Dian_Derecho.png\"]",
+              ".sliderHItem.px-2.px-md-2:nth-child(1) > .flex-center.justify-content-center > .col-md-1.img-responsive.col-2 > .imagen"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 20,
+            "examples": [
+              ".portales > .pb-2.card-block > h5",
+              ".sliderHItem.px-2.px-md-2:nth-child(1) > .flex-center.justify-content-center > .col-md-9.titulo-home.font-weight-bold",
+              ".texto.col-9 > .pl-0.mb-0 > li:nth-child(1) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              ".he_footer_redes > li:nth-child(1) > a[target=\"_blank\"]",
+              ".he_footer_redes > li:nth-child(2) > a[target=\"_blank\"]",
+              ".he_footer_redes > li:nth-child(3) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "list",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+            "help_en": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              ".sliderHItem.px-2.px-md-2:nth-child(1) > .bodypreval.row > .texto.col-9 > .pl-0.mb-0",
+              ".sliderHItem.px-2.px-md-2:nth-child(2) > .bodypreval.row > .texto.col-9 > .pl-0.mb-0",
+              ".sliderHItem.px-2.px-md-2:nth-child(3) > .bodypreval.row > .texto.col-9 > .pl-0.mb-0"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.dian.gov.co/js/jquery-latest.js",
+          "status": 404,
+          "type": "script",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/dian-desktop.jpg"
+    },
+    {
+      "url": "https://www.dian.gov.co/dian/Paginas/Decreto-1419-del-17-de-septiembre-de-2026.aspx",
+      "final_url": "https://www.dian.gov.co/dian/Paginas/Decreto-1419-del-17-de-septiembre-de-2026.aspx",
+      "status": 200,
+      "load_ms": 190,
+      "axe": {
+        "score": 88,
+        "violations": [
+          {
+            "rule": "document-title",
+            "impact": "serious",
+            "criteria": [
+              "2.4.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 2.4.2 (regla document-title)",
+            "help_en": "Documents must have <title> element to aid in navigation",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/document-title?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "html"
+            ]
+          },
+          {
+            "rule": "html-has-lang",
+            "impact": "serious",
+            "criteria": [
+              "3.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 3.1.1 (regla html-has-lang)",
+            "help_en": "<html> element must have a lang attribute",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/html-has-lang?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "html"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.dian.gov.co/Paginas/Inicio.aspx",
+      "final_url": "https://www.dian.gov.co/Paginas/Inicio.aspx",
+      "status": 200,
+      "load_ms": 165,
+      "axe": {
+        "score": 88,
+        "violations": [
+          {
+            "rule": "document-title",
+            "impact": "serious",
+            "criteria": [
+              "2.4.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 2.4.2 (regla document-title)",
+            "help_en": "Documents must have <title> element to aid in navigation",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/document-title?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "html"
+            ]
+          },
+          {
+            "rule": "html-has-lang",
+            "impact": "serious",
+            "criteria": [
+              "3.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 3.1.1 (regla html-has-lang)",
+            "help_en": "<html> element must have a lang attribute",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/html-has-lang?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "html"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.dian.gov.co/",
+      "final_url": "https://www.dian.gov.co/",
+      "status": 200,
+      "load_ms": 3491,
+      "axe": {
+        "score": 72,
+        "violations": [
+          {
+            "rule": "image-alt",
+            "impact": "critical",
+            "criteria": [
+              "1.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+            "help_en": "Images must have alternative text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              "img[src$=\"Escudo_Colombia.png\"]",
+              ".active.sliderHItem.px-2 > .flex-center.justify-content-center > .col-md-1.img-responsive.col-2 > .imagen",
+              ".mt-md-0.active.mt-3 > .card.h-0 > .card-body > .justify-content-center.row > .col-md-2.col-2.col-sm-2 > .imagen"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              ".portales > .pb-2.card-block > h5",
+              ".texto.col-9 > .pl-0.mb-0 > li:nth-child(1) > a[target=\"_blank\"]",
+              ".texto.col-9 > .pl-0.mb-0 > li:nth-child(2) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              ".he_footer_redes > li:nth-child(1) > a[target=\"_blank\"]",
+              ".he_footer_redes > li:nth-child(2) > a[target=\"_blank\"]",
+              ".he_footer_redes > li:nth-child(3) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "list",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+            "help_en": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".active.sliderHItem.px-2 > .bodypreval.row > .texto.col-9 > .pl-0.mb-0"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.dian.gov.co/js/jquery-latest.js",
+          "status": 404,
+          "type": "script",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/dian-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": true,
+    "scroll_width": 405,
+    "viewport_width": 405,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      405,
+      405
+    ],
+    "evidence": {
+      "offenders": [
+        {
+          "selector": "div.row",
+          "right_px": 405,
+          "width_px": 275
+        }
+      ],
+      "screenshot": "screenshots/dian-mobile-overflow.jpg"
+    },
+    "overflow_px": 15
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 58,
+        "accessibility": 63,
+        "best_practices": 69,
+        "seo": 82
+      },
+      "metrics": {
+        "fcp_ms": 3590,
+        "lcp_ms": 9772,
+        "tbt_ms": 178,
+        "cls": 0.136,
+        "speed_index_ms": 4511
+      },
+      "performance_runs": [
+        58,
+        57,
+        59
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "image-alt",
+            "title": "Los elementos de imagen no tienen ningún atributo `[alt]`"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          },
+          {
+            "id": "list",
+            "title": "Las listas no contienen únicamente elementos `<li>` y elementos que admiten secuencias de comandos (`<script>` y `<template>`)."
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          },
+          {
+            "id": "heading-order",
+            "title": "Los elementos de encabezado no aparecen en orden secuencial descendente"
+          },
+          {
+            "id": "landmark-one-main",
+            "title": "El documento no tiene un punto de referencia principal."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-size-responsive",
+            "title": "Muestra imágenes con una resolución baja"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "image-alt",
+            "title": "Los elementos de imagen no tienen ningún atributo `[alt]`"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 75,
+        "accessibility": 56,
+        "best_practices": 73,
+        "seo": 82
+      },
+      "metrics": {
+        "fcp_ms": 1560,
+        "lcp_ms": 2808,
+        "tbt_ms": 0,
+        "cls": 0,
+        "speed_index_ms": 2219
+      },
+      "performance_runs": [
+        61,
+        77,
+        75
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "interactive",
+            "title": "Tiempo necesario para interactuar"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "image-alt",
+            "title": "Los elementos de imagen no tienen ningún atributo `[alt]`"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          },
+          {
+            "id": "list",
+            "title": "Las listas no contienen únicamente elementos `<li>` y elementos que admiten secuencias de comandos (`<script>` y `<template>`)."
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          },
+          {
+            "id": "heading-order",
+            "title": "Los elementos de encabezado no aparecen en orden secuencial descendente"
+          },
+          {
+            "id": "landmark-one-main",
+            "title": "El documento no tiene un punto de referencia principal."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "image-alt",
+            "title": "Los elementos de imagen no tienen ningún atributo `[alt]`"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "sin robots.txt (404)",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 6,
+    "cases": 55,
+    "criteria": [
+      "1.1.1",
+      "1.3.1",
+      "1.4.3",
+      "2.4.2",
+      "2.4.4",
+      "3.1.1",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "image-alt",
+        "impact": "critical",
+        "criteria": [
+          "1.1.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+        "cases": 21
+      },
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 20
+      },
+      {
+        "rule": "document-title",
+        "impact": "serious",
+        "criteria": [
+          "2.4.2"
+        ],
+        "description": "No cumple el criterio WCAG 2.4.2 (regla document-title)",
+        "cases": 2
+      },
+      {
+        "rule": "html-has-lang",
+        "impact": "serious",
+        "criteria": [
+          "3.1.1"
+        ],
+        "description": "No cumple el criterio WCAG 3.1.1 (regla html-has-lang)",
+        "cases": 2
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 6
+      },
+      {
+        "rule": "list",
+        "impact": "serious",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+        "cases": 4
+      }
+    ]
+  },
+  "failed_resources_first_party": 1,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 70,
+    "mobile": 50,
+    "performance": 75,
+    "best_practices": 71,
+    "seo": 82,
+    "failed_resources": 90,
+    "overall": 70
+  },
+  "light": "amarillo"
+}

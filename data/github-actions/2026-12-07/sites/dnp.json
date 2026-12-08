@@ -1,0 +1,446 @@
+{
+  "id": "dnp",
+  "name": "Departamento Nacional de Planeación",
+  "category": "Entidad nacional",
+  "url": "https://www.dnp.gov.co/",
+  "audited_at": "2026-12-08T01:16:09+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.dnp.gov.co/",
+      "final_url": "https://www.dnp.gov.co/",
+      "status": 200,
+      "load_ms": 3762,
+      "axe": {
+        "score": 90,
+        "violations": [
+          {
+            "rule": "aria-valid-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr)",
+            "help_en": "ARIA attributes must conform to valid names",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".btn-Act"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/dnp-desktop.jpg"
+    },
+    {
+      "url": "https://www.dnp.gov.co/Paginas/Politica-de-seguridad.aspx",
+      "final_url": "https://www.dnp.gov.co/Paginas/Politica-de-seguridad.aspx",
+      "status": 200,
+      "load_ms": 1061,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "aria-valid-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr)",
+            "help_en": "ARIA attributes must conform to valid names",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".btn-Act"
+            ]
+          },
+          {
+            "rule": "nested-interactive",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+            "help_en": "Interactive controls must not be nested",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              "#DNPDropdown9981",
+              "#DNPDropdown9982",
+              "#DNPDropdown9983"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "ul:nth-child(12) > li:nth-child(4) > a:nth-child(2)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.dnp.gov.co/politica-de-seguridad",
+      "final_url": "https://www.dnp.gov.co/politica-de-seguridad",
+      "status": 200,
+      "load_ms": 1012,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "aria-valid-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr)",
+            "help_en": "ARIA attributes must conform to valid names",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".btn-Act"
+            ]
+          },
+          {
+            "rule": "nested-interactive",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+            "help_en": "Interactive controls must not be nested",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              "#DNPDropdown6831",
+              "#DNPDropdown6832",
+              "#DNPDropdown6833"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "ul:nth-child(12) > li:nth-child(4) > a:nth-child(2)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.dnp.gov.co/",
+      "final_url": "https://www.dnp.gov.co/",
+      "status": 200,
+      "load_ms": 4114,
+      "axe": {
+        "score": 90,
+        "violations": [
+          {
+            "rule": "aria-valid-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr)",
+            "help_en": "ARIA attributes must conform to valid names",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".btn-Act"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://colaboracion.dnp.gov.co/CDT/PublishingImages/HomeDNP/banners/banner-conexion-milagro-mobile.jpg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_BLOCKED_BY_ORB",
+          "first_party": true,
+          "kind": "network"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/dnp-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": true,
+    "scroll_width": 394,
+    "viewport_width": 394,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      394,
+      394
+    ],
+    "evidence": {
+      "offenders": [
+        {
+          "selector": "button.DNPDocs-arrow",
+          "right_px": 394,
+          "width_px": 84
+        }
+      ],
+      "screenshot": "screenshots/dnp-mobile-overflow.jpg"
+    },
+    "overflow_px": 4
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 30,
+        "accessibility": 93,
+        "best_practices": 73,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 14925,
+        "lcp_ms": 37329,
+        "tbt_ms": 1380,
+        "cls": 0.0,
+        "speed_index_ms": 15353
+      },
+      "performance_runs": [
+        30,
+        30,
+        28
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-valid-attr",
+            "title": "Los atributos `[aria-*]` no son válidos o no están bien escritos"
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Los elementos con etiquetas de texto visibles no tienen nombres accesibles que coincidan."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          },
+          {
+            "id": "valid-source-maps",
+            "title": "No hay mapas de origen para JavaScript propio de gran tamaño"
+          }
+        ],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 45,
+        "accessibility": 93,
+        "best_practices": 73,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 3606,
+        "lcp_ms": 6412,
+        "tbt_ms": 244,
+        "cls": 0.113,
+        "speed_index_ms": 3760
+      },
+      "performance_runs": [
+        46,
+        45,
+        45
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-valid-attr",
+            "title": "Los atributos `[aria-*]` no son válidos o no están bien escritos"
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Los elementos con etiquetas de texto visibles no tienen nombres accesibles que coincidan."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          },
+          {
+            "id": "valid-source-maps",
+            "title": "No hay mapas de origen para JavaScript propio de gran tamaño"
+          }
+        ],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 1,
+  "wcag": {
+    "rules_count": 3,
+    "cases": 11,
+    "criteria": [
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "aria-valid-attr",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr)",
+        "cases": 3
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 2
+      },
+      {
+        "rule": "nested-interactive",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+        "cases": 6
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 88,
+    "mobile": 28,
+    "performance": 45,
+    "best_practices": 73,
+    "seo": 100,
+    "failed_resources": 100,
+    "overall": 70
+  },
+  "light": "amarillo"
+}
