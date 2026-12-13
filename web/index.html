@@ -24,6 +24,10 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
 
+  <script>
+    // Aplica el tema guardado antes de pintar (evita un destello del tema equivocado).
+    try { var t = localStorage.getItem("radar-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -47,6 +51,10 @@
     </a>
     <div class="topbar-right">
       <p class="scan-date" id="scan-date" aria-live="polite" data-i18n="loading">Cargando la última medición…</p>
+      <button class="lang theme" type="button" id="theme-toggle" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
       <button class="lang" type="button" id="lang-toggle" lang="en" aria-label="Read in English">EN</button>
     </div>
   </header>
@@ -61,9 +69,21 @@
         <p class="series-note fineprint" id="series-note"></p>
         <p class="lead" data-i18n="lead">Cada semana un robot visita estos sitios como un ciudadano más y mide accesibilidad, versión móvil, rendimiento y buenas prácticas. Más cerca del centro del radar, mejor nota.</p>
         <dl class="kpis" id="kpis">
-          <div class="ja-kpi"><dt data-i18n="kpiAvg">Nota promedio</dt><dd class="ja-kpi__value" id="kpi-avg">–</dd></div>
-          <div class="ja-kpi"><dt data-i18n="kpiGood">Sitios con nota buena (≥ 80)</dt><dd class="ja-kpi__value" id="kpi-green">–</dd></div>
-          <div class="ja-kpi"><dt data-i18n="kpiRules">Reglas WCAG incumplidas (mediana por sitio)</dt><dd class="ja-kpi__value" id="kpi-rules">–</dd></div>
+          <div class="ja-kpi kpi-chart">
+            <dt data-i18n="kpiAvg">Nota promedio</dt>
+            <dd class="kpi-viz" id="viz-avg"></dd>
+            <dd class="ja-kpi__value kpi-over" id="kpi-avg">–</dd>
+          </div>
+          <div class="ja-kpi kpi-chart">
+            <dt data-i18n="kpiGood">Sitios con nota buena (≥ 80)</dt>
+            <dd class="kpi-viz" id="viz-lights"></dd>
+            <dd class="ja-kpi__value" id="kpi-green">–</dd>
+          </div>
+          <div class="ja-kpi kpi-chart">
+            <dt id="kpi-rules-label" data-i18n="kpiFail">Portales que incumplen WCAG</dt>
+            <dd class="kpi-viz" id="viz-fail"></dd>
+            <dd class="ja-kpi__value kpi-over" id="kpi-rules">–</dd>
+          </div>
         </dl>
       </div>
 
@@ -122,10 +142,17 @@
           <p class="fineprint" data-i18n="topRulesNote">Portales en los que axe-core detectó cada regla (cuenta sitios, no casos).</p>
           <ol class="rule-bars" id="top-rules"></ol>
         </article>
-        <article class="ja-card">
-          <h3 data-i18n="byCategoryTitle">Nota promedio por tipo de entidad</h3>
-          <ul class="rule-bars" id="by-category"></ul>
-        </article>
+        <div class="findings-col">
+          <article class="ja-card">
+            <h3 data-i18n="byCategoryTitle">Nota promedio por tipo de entidad</h3>
+            <ul class="rule-bars" id="by-category"></ul>
+          </article>
+          <article class="ja-card" id="trend-card" hidden>
+            <h3 data-i18n="trendTitle">Nota promedio, semana a semana</h3>
+            <div id="trend"></div>
+            <p class="fineprint" id="trend-note"></p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -143,6 +170,7 @@
         <h2 id="ranking-title" data-i18n="rankingTitle">Tabla de posiciones</h2>
         <div class="filters" role="group" data-i18n-aria="filtersLabel" aria-label="Filtrar por tipo de entidad" id="filters"></div>
       </div>
+      <p class="heat-legend fineprint"><span data-i18n="heatLegend">Color de cada prueba:</span> <span class="heat good">80+</span> <span class="heat mid">50–79</span> <span class="heat low">&lt; 50</span> <span data-i18n="heatHint">· Elige un portal para ver su ficha con capturas.</span></p>
       <div class="table-scroll ja-table-wrap" tabindex="0" role="region" data-i18n-aria="tableRegion" aria-label="Tabla de posiciones (se puede desplazar)">
         <table class="ranking ja-table">
           <caption class="sr-only" data-i18n="tableCaption">Portales ordenados por nota global. Elige un portal para ver su ficha.</caption>
@@ -150,14 +178,14 @@
             <tr>
               <th scope="col">#</th>
               <th scope="col" data-i18n="colSite">Portal</th>
-              <th scope="col" data-i18n="colScore">Nota</th>
-              <th scope="col" class="c-wide num" data-i18n="colA11y">Accesib.</th>
-              <th scope="col" class="c-wide num" data-i18n="colMobile">Móvil</th>
-              <th scope="col" class="c-wide num" data-i18n="colPerf">Rendim.</th>
-              <th scope="col" class="c-wide num" data-i18n="colBest">Buenas pr.</th>
-              <th scope="col" class="c-wide num">SEO</th>
-              <th scope="col" class="c-wide num" data-i18n="colFailed">Rec. fallidos</th>
-              <th scope="col" class="c-mid num" data-i18n="colWcag">Reglas WCAG</th>
+              <th scope="col" class="score-col" data-i18n="colScore">Nota</th>
+              <th scope="col" class="num heat-col"><span data-i18n="colA11y">Accesib.</span><span class="th-w" data-weight="accessibility"></span></th>
+              <th scope="col" class="num heat-col"><span data-i18n="colMobile">Móvil</span><span class="th-w" data-weight="mobile"></span></th>
+              <th scope="col" class="num heat-col"><span data-i18n="colPerf">Rendim.</span><span class="th-w" data-weight="performance"></span></th>
+              <th scope="col" class="num heat-col"><span data-i18n="colBest">Buenas pr.</span><span class="th-w" data-weight="best_practices"></span></th>
+              <th scope="col" class="num heat-col"><span>SEO</span><span class="th-w" data-weight="seo"></span></th>
+              <th scope="col" class="num heat-col"><span data-i18n="colFailed">Rec. fallidos</span><span class="th-w" data-weight="failed_resources"></span></th>
+              <th scope="col" class="num" data-i18n="colWcag">Reglas WCAG</th>
             </tr>
           </thead>
           <tbody id="ranking-body"></tbody>
@@ -168,7 +196,7 @@
 
     <section class="method" aria-labelledby="method-title">
       <h2 id="method-title" data-i18n="methodTitle">Cómo se calcula la nota</h2>
-      <ol class="weights" id="weights"></ol>
+      <div class="weights" id="weights"></div>
       <div class="method-grid">
         <article class="ja-card">
           <h3 data-i18n="m1Title">Accesibilidad primero</h3>

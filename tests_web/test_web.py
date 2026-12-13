@@ -167,3 +167,27 @@ def test_counters_expose_final_value_to_screen_readers(page, base_url):
     summary = latest_summary()
     page.goto(base_url)
     expect(page.locator("#kpi-avg .sr-only")).to_have_text(str(summary["average_overall"]))
+
+
+def test_theme_toggle_switches_and_persists(page, base_url):
+    page.goto(base_url)
+    expect(page.locator("#ranking-body tr").first).to_be_visible()
+    expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    page.get_by_role("button", name="Cambiar a tema claro").click()
+    expect(page.locator("html")).to_have_attribute("data-theme", "light")
+    assert run_axe(page) == []
+    page.reload()
+    expect(page.locator("html")).to_have_attribute("data-theme", "light")
+    page.get_by_role("button", name="Cambiar a tema oscuro").click()
+    expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+
+
+def test_hero_charts_and_heatmap_are_drawn(page, base_url):
+    summary = latest_summary()
+    page.goto(base_url)
+    expect(page.locator("#viz-avg svg.gauge")).to_have_attribute("role", "img")
+    expect(page.locator("#viz-lights .w")).to_have_count(summary["sites_audited"])
+    scored = [s for s in summary["sites"] if s["overall"] is not None]
+    expect(page.locator("#ranking-body .heat-cell")).to_have_count(len(summary["sites"]) * 6)
+    expect(page.locator("#weights .wseg")).to_have_count(6)
+    assert len(scored) > 0

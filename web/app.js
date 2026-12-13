@@ -124,6 +124,7 @@ function applyStaticText() {
   toggle.textContent = t("langButton");
   toggle.setAttribute("aria-label", t("langLabel"));
   toggle.setAttribute("lang", state.lang === "es" ? "en" : "es");
+  applyThemeButton();
   renderHero(state.summary?.sites_audited ?? 30);
 }
 
@@ -136,6 +137,30 @@ function setLang(lang) {
   applyStaticText();
   if (state.summary) renderAll();
   if (state.openId && $("#sheet").open) openSheet(state.openId);
+}
+
+// ---------- Tema claro / oscuro ----------
+
+function currentTheme() {
+  return document.documentElement.dataset.theme === "light" ? "light" : "dark";
+}
+
+function applyThemeButton() {
+  const toggle = $("#theme-toggle");
+  const dark = currentTheme() === "dark";
+  toggle.setAttribute("aria-label", t(dark ? "themeToLight" : "themeToDark"));
+  toggle.setAttribute("aria-pressed", String(!dark));
+  toggle.title = t(dark ? "themeToLight" : "themeToDark");
+}
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  try { localStorage.setItem("radar-theme", theme); } catch { /* sin almacenamiento */ }
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.content = theme === "dark" ? "#121417" : "#FFFFFF";
+  applyThemeButton();
+  // El radar 3D lee sus colores de los tokens: se vuelve a dibujar con el tema nuevo.
+  if (state.summary) renderRadar(state.summary);
 }
 
 // ---------- Contadores ----------
@@ -184,9 +209,17 @@ function renderHeader(summary) {
   $("#scan-date").textContent = t("lastScan", { date: formatDate(summary.date) });
   renderHero(summary.sites_audited);
   $("#kpi-avg").replaceChildren(...counter(summary.average_overall));
+  $("#viz-avg").replaceChildren(gauge(summary.average_overall));
   $("#kpi-green").replaceChildren(...counter(summary.lights.verde, { suffix: `/${summary.sites_audited}` }));
+  $("#viz-lights").replaceChildren(waffle(summary));
   const rules = median(summary.sites.map((s) => s.wcag_rules));
-  $("#kpi-rules").replaceChildren(...counter(rules, { digits: Number.isInteger(rules) ? 0 : 1 }));
+  const f = summary.findings || {};
+  const failing = f.sites_with_any_wcag_rule, measured = f.sites_measured;
+  $("#kpi-rules-label").textContent = t("kpiFailNote", { m: numberFmt(rules, 1) });
+  if (typeof failing === "number" && measured) {
+    $("#kpi-rules").replaceChildren(...counter(failing), el("span", { class: "kpi-of", text: `/${measured}` }));
+    $("#viz-fail").replaceChildren(donut(failing / measured, t("donutLabel", { k: failing, n: measured })));
+  }
   const m = summary.measurement || {};
   $("#series-note").textContent = t(state.latest?.official ? "seriesOfficial" : "seriesInitial", { origin: summary.origin || "–" });
   $("#measured-from").textContent = t("measuredFrom", {
@@ -198,17 +231,105 @@ function renderHeader(summary) {
   });
 }
 
+// Barra apilada con el porcentaje de cada prueba y, debajo, la leyenda con el nombre completo.
 function renderWeights(summary) {
+  const items = COMPONENT_KEYS.map((key, i) => ({ key, i, pct: Math.round((summary.weights[key] || 0) * 100), label: COMPONENT_LABEL[state.lang][key] }));
   $("#weights").replaceChildren(
-    ...COMPONENT_KEYS.map((key) => {
-      const pct = Math.round((summary.weights[key] || 0) * 100);
-      return el("li", {},
-        el("span", { text: COMPONENT_LABEL[state.lang][key] }),
-        el("span", { class: "bar", "aria-hidden": "true" }, el("span", { style: `width:${pct * 2.5}%` })),
-        el("span", { class: "pct", text: `${pct} %` }),
-      );
-    }),
+    el("div", { class: "weights-bar", role: "img", "aria-label": t("weightsLabel", { list: items.map((it) => `${it.label} ${it.pct} %`).join(", ") }) },
+      ...items.map((it) => el("span", { class: `wseg w${it.i}`, style: `flex:${it.pct}`, "aria-hidden": "true", text: `${it.pct} %` })),
+    ),
+    el("ul", { class: "weights-legend" },
+      ...items.map((it) => el("li", {}, el("span", { class: `wdot w${it.i}`, "aria-hidden": "true" }), it.label, " ", el("b", { text: `${it.pct} %` }))),
+    ),
   );
+  for (const node of document.querySelectorAll(".th-w")) {
+    const pct = Math.round((summary.weights[node.dataset.weight] || 0) * 100);
+    node.textContent = `${pct} %`;
+  }
+}
+
+// ---------- Mini gráficas (SVG, colores desde los tokens) ----------
+
+// Medio círculo de 0 a 100: pista gris y arco del color del nivel.
+function gauge(value) {
+  const r = 52;
+  const point = (v) => [(-r * Math.cos(Math.PI * v)).toFixed(1), (-r * Math.sin(Math.PI * v)).toFixed(1)];
+  const arc = (a, b) => { const [x0, y0] = point(a), [x1, y1] = point(b); return `M${x0} ${y0} A${r} ${r} 0 0 1 ${x1} ${y1}`; };
+  const v = Math.max(0, Math.min(100, value ?? 0)) / 100;
+  const chart = svg("svg", { class: "gauge", viewBox: "-64 -62 128 68", role: "img", "aria-label": t("gaugeLabel", { v: numberFmt(value) }) });
+  chart.append(svg("path", { class: "gauge-track", d: arc(0, 1) }));
+  if (v > 0) chart.append(svg("path", { class: `gauge-value ${levelClass(value)}`, d: arc(0, Math.max(v, 0.001)) }));
+  return chart;
+}
+
+// Un cuadro por portal, con la forma del nivel (círculo, triángulo, cuadrado) y punteado si no hay dato.
+function waffle(summary) {
+  const l = summary.lights;
+  const order = ["verde", "amarillo", "rojo", "sin_dato"];
+  const grid = el("span", {
+    class: "waffle", role: "img",
+    "aria-label": t("waffleLabel", { good: l.verde || 0, warn: l.amarillo || 0, bad: l.rojo || 0, na: l.sin_dato || 0 }),
+  });
+  for (const key of order) for (let i = 0; i < (l[key] || 0); i += 1) grid.append(el("span", { class: `w ${key}` }));
+  return grid;
+}
+
+function donut(fraction, label) {
+  const c = 2 * Math.PI * 50;
+  const chart = svg("svg", { class: "donut", viewBox: "0 0 120 120", role: "img", "aria-label": label });
+  chart.append(svg("circle", { class: "donut-track", cx: 60, cy: 60, r: 50 }));
+  chart.append(svg("circle", { class: "donut-value", cx: 60, cy: 60, r: 50, "stroke-dasharray": `${(fraction * c).toFixed(1)} ${c.toFixed(1)}` }));
+  return chart;
+}
+
+function ring(fraction, tone) {
+  const chart = donut(fraction, "");
+  chart.removeAttribute("role");
+  chart.removeAttribute("aria-label");
+  chart.setAttribute("aria-hidden", "true");
+  chart.classList.add("ring", tone);
+  return chart;
+}
+
+function renderTrend(summary) {
+  const card = $("#trend-card");
+  const origin = summary.origin;
+  const runs = (state.history?.origins?.[origin]?.runs || []).filter((r) => typeof r.average_overall === "number");
+  card.hidden = runs.length < 2;
+  if (card.hidden) return;
+  const values = runs.map((r) => r.average_overall);
+  const lo = Math.floor(Math.min(...values) - 2), hi = Math.ceil(Math.max(...values) + 2);
+  const w = 320, h = 120;
+  const x = (i) => (i * w) / (runs.length - 1);
+  const y = (v) => h - ((v - lo) / (hi - lo)) * h;
+  const short = (iso) => {
+    const [yy, m, d] = iso.split("-").map(Number);
+    return new Date(Date.UTC(yy, m - 1, d, 12)).toLocaleDateString(state.lang === "en" ? "en-US" : "es-CO", { day: "numeric", month: "short", timeZone: "UTC" });
+  };
+  const chart = svg("svg", {
+    class: "trend", viewBox: `-30 -14 ${w + 44} ${h + 34}`, role: "img",
+    "aria-label": t("trendLabel", { points: runs.map((r) => `${short(r.date)} ${r.average_overall}`).join(", ") }),
+  });
+  for (const v of [lo, Math.round((lo + hi) / 2), hi]) {
+    chart.append(svg("line", { class: "trend-grid", x1: 0, x2: w, y1: y(v), y2: y(v) }));
+    const label = svg("text", { class: "trend-axis", x: -8, y: y(v) + 4, "text-anchor": "end" });
+    label.textContent = String(v);
+    chart.append(label);
+  }
+  const pts = values.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`);
+  chart.append(svg("path", { class: "trend-area", d: `M0 ${h} L${pts.join(" L")} L${w} ${h} Z` }));
+  chart.append(svg("polyline", { class: "trend-line", points: pts.join(" ") }));
+  values.forEach((v, i) => chart.append(svg("circle", { class: "trend-dot", cx: x(i), cy: y(v), r: 4 })));
+  const last = svg("text", { class: "trend-last", x: w, y: y(values.at(-1)) - 10, "text-anchor": "end" });
+  last.textContent = String(values.at(-1));
+  chart.append(last);
+  for (const [i, anchor] of [[0, "start"], [runs.length - 1, "end"]]) {
+    const label = svg("text", { class: "trend-axis", x: x(i), y: h + 20, "text-anchor": anchor });
+    label.textContent = short(runs[i].date);
+    chart.append(label);
+  }
+  $("#trend").replaceChildren(chart);
+  $("#trend-note").textContent = t("trendNote", { origin, n: runs.length });
 }
 
 // ---------- Hallazgos ----------
@@ -226,24 +347,30 @@ function renderFindings(summary) {
 
   const rule = (id) => f.top_rules.find((r) => r.rule === id);
   const cards = [
-    [f.sites_with_critical_rule, "fCritical"],
-    [rule("link-name")?.sites, "fTopRule"],
-    [rule("color-contrast")?.sites, "fContrast"],
-    [f.sites_with_mobile_overflow, "fOverflow"],
+    [f.sites_with_critical_rule, "fCritical", "bad"],
+    [rule("link-name")?.sites, "fTopRule", "route"],
+    [rule("color-contrast")?.sites, "fContrast", "route"],
+    [f.sites_with_mobile_overflow, "fOverflow", "info"],
   ].filter(([value]) => typeof value === "number");
 
   $("#findings-grid").replaceChildren(
-    ...cards.map(([value, key]) =>
+    ...cards.map(([value, key, tone]) =>
       el("article", { class: "finding ja-card" },
-        el("p", { class: "finding-num" }, el("span", {}, ...counter(value)), el("span", { class: "finding-of", text: ` ${t("ofSites", { n })}` })),
+        el("div", { class: "finding-head" },
+          ring(value / n, tone),
+          el("p", { class: "finding-num" }, el("span", {}, ...counter(value)), el("span", { class: "finding-of", text: ` ${t("ofSites", { n })}` })),
+        ),
         el("p", { class: "finding-text", text: t(key) }),
       ),
     ),
     el("article", { class: "finding ja-card" },
+      el("div", { class: "finding-head" },
+      ring((f.median_accessibility ?? 0) / 100, "good"),
       el("p", { class: "finding-num" },
         el("span", {}, ...counter(f.median_accessibility)),
         el("span", { class: "finding-of", text: " / " }),
         el("span", {}, ...counter(f.median_mobile_performance)),
+      ),
       ),
       el("p", { class: "finding-text", text: t("fMedians", { a11y: numberFmt(f.median_accessibility), perf: numberFmt(f.median_mobile_performance) }) }),
     ),
@@ -253,7 +380,7 @@ function renderFindings(summary) {
     ...f.top_rules.map((r) =>
       el("li", {},
         el("span", { class: "rb-label" }, el("strong", { text: ruleLabel(r.rule) }), el("span", { class: "rb-crit", text: `WCAG ${r.criteria.join(", ")} · ${IMPACT_LABEL[state.lang][r.impact] || r.impact}` })),
-        el("span", { class: "rb-bar", "aria-hidden": "true" }, el("span", { style: `width:${(r.sites / n) * 100}%` })),
+        el("span", { class: "rb-bar", "aria-hidden": "true" }, el("span", { class: r.impact === "critical" ? "rojo" : "", style: `width:${(r.sites / n) * 100}%` })),
         el("span", { class: "rb-val", text: t("sitesCount", { k: r.sites, n }) }),
       ),
     ),
@@ -423,10 +550,28 @@ function dimRadar() {
   }
 }
 
-function valueCell(value, extraClass = "") {
-  if (value === null || value === undefined) return el("td", { class: `num ${extraClass}` }, el("span", { class: "na", text: t("noData") }));
-  const level = value < 50 ? "low" : value < 80 ? "mid" : "";
-  return el("td", { class: `num ${extraClass}` }, el("span", { class: `cell-bar ${level}`, text: String(value) }));
+// Celda del mapa de calor: el número siempre visible y el fondo según el nivel.
+function valueCell(value) {
+  if (value === null || value === undefined) return el("td", { class: "num heat-cell" }, el("span", { class: "heat na", text: "–" }, el("span", { class: "sr-only", text: t("noData") })));
+  const level = value < 50 ? "low" : value < 80 ? "mid" : "good";
+  return el("td", { class: "num heat-cell" }, el("span", { class: `heat ${level}`, text: String(value) }));
+}
+
+function scoreCell(site) {
+  if (site.overall === null || site.overall === undefined) return el("td", { class: "score-col" }, el("span", { class: "na", text: t("noData") }));
+  return el("td", { class: "score-col" },
+    el("span", { class: "score-wrap" },
+      statusBadge(site, String(site.overall)),
+      el("span", { class: "score-bar", "aria-hidden": "true" }, el("span", { class: site.light, style: `width:${site.overall}%` })),
+    ),
+  );
+}
+
+function wcagCell(site) {
+  const n = site.wcag_rules;
+  if (n === null || n === undefined) return el("td", { class: "num", text: "–" });
+  const tone = n === 0 ? "zero" : n >= 7 ? "high" : "";
+  return el("td", { class: "num", title: t("casesTitle", { n: site.wcag_cases ?? 0 }) }, el("span", { class: `wcag-pill ${tone}`, text: String(n) }));
 }
 
 function renderTable(summary) {
@@ -434,15 +579,17 @@ function renderTable(summary) {
   body.replaceChildren(
     ...summary.sites.filter(matchesFilter).map((site) => {
       const scores = site.scores || {};
-      return el("tr", {},
+      return el("tr", { class: site.overall === null || site.overall === undefined ? "unscored" : "" },
         el("td", { class: "rank", text: site.rank ?? "–" }),
-        el("td", {},
+        el("td", { class: "site-col" },
           el("button", { class: "site-btn", type: "button", onclick: () => openSheet(site.id), text: site.name }),
           el("span", { class: "site-cat", text: categoryLabel(site.category) }),
+          site.status !== "ok" && (site.overall === null || site.overall === undefined) && !site.scores?.accessibility
+            ? el("span", { class: "site-cat no-resp", text: t("noResponse") }) : null,
         ),
-        el("td", {}, statusBadge(site, site.overall === null || site.overall === undefined ? null : String(site.overall))),
-        ...COMPONENT_KEYS.map((key) => valueCell(scores[key], "c-wide")),
-        el("td", { class: "num c-mid", text: site.wcag_rules ?? "–", title: t("casesTitle", { n: site.wcag_cases ?? 0 }) }),
+        scoreCell(site),
+        ...COMPONENT_KEYS.map((key) => valueCell(scores[key])),
+        wcagCell(site),
       );
     }),
   );
@@ -615,6 +762,7 @@ function renderAll() {
   const summary = state.summary;
   renderHeader(summary);
   renderFindings(summary);
+  renderTrend(summary);
   renderWeights(summary);
   renderRadar(summary);
   renderFilters(summary);
@@ -626,6 +774,9 @@ async function main() {
   applyStaticText();
   setupDialog();
   $("#lang-toggle").addEventListener("click", () => setLang(state.lang === "es" ? "en" : "es"));
+  $("#theme-toggle").addEventListener("click", () => setTheme(currentTheme() === "dark" ? "light" : "dark"));
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.content = currentTheme() === "dark" ? "#121417" : "#FFFFFF";
   $("#view-3d").addEventListener("click", () => setView("3d"));
   $("#view-flat").addEventListener("click", () => setView("flat"));
   try {

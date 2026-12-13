@@ -6,8 +6,10 @@
 const TAU = Math.PI * 2;
 const SWEEP_SPEED = TAU / 6000; // una vuelta cada 6 s, igual que la vista plana
 
-function cssVar(name, fallback) {
-  const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+// Lee los tokens desde el propio canvas: la pantalla del radar fija su paleta oscura en CSS,
+// así se ve igual con el tema claro y con el oscuro.
+function cssVar(node, name, fallback) {
+  const value = getComputedStyle(node).getPropertyValue(name).trim();
   return value || fallback;
 }
 
@@ -21,15 +23,15 @@ export function createRadar3D(canvas, { onSelect, onHover, reduceMotion }) {
   const colors = {};
 
   function readColors() {
-    colors.good = cssVar("--status-good", "#3FB950");
-    colors.warn = cssVar("--status-warn-dot", "#E3B341");
-    colors.bad = cssVar("--status-bad", "#FF7B5C");
-    colors.route = cssVar("--route-q", "#E0569A");
-    colors.routeInk = cssVar("--ink-q", "#FF7AAE");
-    colors.ring = cssVar("--color-border-strong", "#6E767F");
-    colors.text = cssVar("--color-fg-muted", "#A2A9B1");
-    colors.disc = cssVar("--color-surface", "#1A1D21");
-    colors.font = cssVar("--font-body", "Verdana, sans-serif");
+    colors.good = cssVar(canvas, "--status-good", "#3FB950");
+    colors.warn = cssVar(canvas, "--status-warn-dot", "#E3B341");
+    colors.bad = cssVar(canvas, "--status-bad", "#FF7B5C");
+    colors.route = cssVar(canvas, "--route-q", "#E0569A");
+    colors.routeInk = cssVar(canvas, "--ink-q", "#FF7AAE");
+    colors.ring = cssVar(canvas, "--color-border-strong", "#6E767F");
+    colors.text = cssVar(canvas, "--color-fg-muted", "#A2A9B1");
+    colors.disc = cssVar(canvas, "--color-surface", "#1A1D21");
+    colors.font = cssVar(canvas, "--font-body", "Verdana, sans-serif");
   }
 
   function resize() {
