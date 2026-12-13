@@ -234,9 +234,16 @@ function renderHeader(summary) {
 // Barra apilada con el porcentaje de cada prueba y, debajo, la leyenda con el nombre completo.
 function renderWeights(summary) {
   const items = COMPONENT_KEYS.map((key, i) => ({ key, i, pct: Math.round((summary.weights[key] || 0) * 100), label: COMPONENT_LABEL[state.lang][key] }));
+  const total = items.reduce((sum, it) => sum + it.pct, 0);
   $("#weights").replaceChildren(
-    el("div", { class: "weights-bar", role: "img", "aria-label": t("weightsLabel", { list: items.map((it) => `${it.label} ${it.pct} %`).join(", ") }) },
-      ...items.map((it) => el("span", { class: `wseg w${it.i}`, style: `flex:${it.pct}`, "aria-hidden": "true", text: `${it.pct} %` })),
+    el("div", { class: "weights-row" },
+      el("div", { class: "weights-bar", role: "img", "aria-label": t("weightsLabel", { list: items.map((it) => `${it.label} ${it.pct} %`).join(", ") + ` = ${total} %` }) },
+        ...items.map((it) => el("span", { class: `wseg w${it.i}`, style: `flex:${it.pct}`, "aria-hidden": "true", text: `${it.pct} %` })),
+      ),
+      el("span", { class: "weights-total", "aria-hidden": "true" },
+        el("span", { class: "wt-eq", text: "=" }),
+        el("span", { class: "wt-box" }, el("b", { text: `${total} %` }), el("small", { text: t("weightsTotal") })),
+      ),
     ),
     el("ul", { class: "weights-legend" },
       ...items.map((it) => el("li", {}, el("span", { class: `wdot w${it.i}`, "aria-hidden": "true" }), it.label, " ", el("b", { text: `${it.pct} %` }))),

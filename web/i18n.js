@@ -137,6 +137,7 @@ export const TEXT = {
     heatHint: "· Elige un portal para ver su ficha con capturas.",
     noResponse: "Sin respuesta esta semana",
     weightsLabel: "Peso de cada prueba en la nota: {list}",
+    weightsTotal: "nota total",
   },
   en: {
     pageTitle: "Radar .gov.co · Accessibility of 30 Colombian government websites",
@@ -274,6 +275,7 @@ export const TEXT = {
     heatHint: "· Choose a website to open its sheet with screenshots.",
     noResponse: "No response this week",
     weightsLabel: "Weight of each test in the score: {list}",
+    weightsTotal: "total score",
   },
 };
 

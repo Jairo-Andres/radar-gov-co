@@ -406,3 +406,21 @@ h2 { font: var(--weight-black) clamp(var(--text-xl), 4vw, var(--text-2xl)) / var
 .wdot { width: 14px; height: 14px; border-radius: 3px; flex: none; }
 .w0 { background: var(--w0-bg); color: var(--w0-fg); } .w1 { background: var(--w1-bg); color: var(--w1-fg); } .w2 { background: var(--w2-bg); color: var(--w2-fg); }
 .w3 { background: var(--w3-bg); color: var(--w3-fg); } .w4 { background: var(--w4-bg); color: var(--w4-fg); } .w5 { background: var(--w5-bg); color: var(--w5-fg); }
+
+/* Total de los pesos: "= 100 %" al final de la barra. */
+.weights-row { display: flex; align-items: stretch; gap: var(--space-2); }
+.weights-row .weights-bar { flex: 1; min-width: 0; }
+.weights-total { display: flex; align-items: center; gap: var(--space-2); flex: none; }
+.wt-eq { font: var(--weight-black) var(--text-xl) / 1 var(--font-display); color: var(--color-fg-muted); }
+.wt-box {
+  display: grid; place-items: center; align-content: center; min-width: 4.5rem; height: 48px; padding: 0 var(--space-3);
+  border-radius: var(--radius-md); border: var(--border-2) solid var(--color-fg); background: var(--color-surface);
+}
+.wt-box b { font: var(--weight-black) var(--text-md) / 1 var(--font-display); }
+.wt-box small { font: var(--text-xs) / 1.1 var(--font-body); color: var(--color-fg-muted); }
+@media (max-width: 600px) {
+  .weights-row { flex-wrap: wrap; justify-content: flex-end; }
+  .weights-row .weights-bar { flex-basis: 100%; }
+  .wseg { font-size: 11px; letter-spacing: -0.02em; }
+  .wt-box { display: flex; gap: var(--space-2); height: 40px; }
+}
