@@ -15,6 +15,7 @@ const SECTORS = [
   { key: "Ministerio" },
   { key: "Entidad nacional" },
   { key: "Órgano de control" },
+  { key: "Gobernación" },
   { key: "Alcaldía" },
   { key: "Portales", includes: ["Presidencia", "Portal del Estado"] },
 ];
@@ -125,7 +126,7 @@ function applyStaticText() {
   toggle.setAttribute("aria-label", t("langLabel"));
   toggle.setAttribute("lang", state.lang === "es" ? "en" : "es");
   applyThemeButton();
-  renderHero(state.summary?.sites_audited ?? 30);
+  renderHero(state.summary?.sites_audited ?? 61);
 }
 
 function setLang(lang) {

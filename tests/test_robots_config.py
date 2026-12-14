@@ -65,4 +65,6 @@ def test_config_rejects_duplicate_ids(tmp_path):
 
 def test_real_sites_file_is_valid():
     _, sites = load_config("sites.yaml")
-    assert len(sites) == 30
+    assert len(sites) == 61
+    assert len({s.id for s in sites}) == 61  # IDs únicos
+    assert len({s.url for s in sites}) == 61  # sin URLs repetidas

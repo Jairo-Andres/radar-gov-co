@@ -6,7 +6,7 @@
 
 ## Español
 
-Auditoría semanal y automática de la calidad de 30 portales públicos colombianos: accesibilidad (WCAG 2.1 AA), versión móvil, rendimiento, buenas prácticas, SEO y recursos fallidos. Los resultados quedan en JSON por fecha para publicarlos como ranking en una web (fase 2, diseño "El radar").
+Auditoría semanal y automática de la calidad de 61 portales públicos colombianos: accesibilidad (WCAG 2.1 AA), versión móvil, rendimiento, buenas prácticas, SEO y recursos fallidos. Los resultados quedan en JSON por fecha para publicarlos como ranking en una web (fase 2, diseño "El radar").
 
 ### Nota global: componentes y pesos (metodología versión 2)
 
@@ -85,7 +85,7 @@ Tráfico por sitio y semana: 1 lectura de robots.txt, 8 cargas de la página de 
 
 ### Sitios auditados y excluidos
 
-Los 30 sitios están en [`sites.yaml`](sites.yaml): Presidencia, el portal GOV.CO, 12 ministerios, 8 entidades nacionales (DIAN, Registraduría, DANE, DNP, ICBF, Policía, Migración Colombia y Supersalud), Procuraduría, Contraloría y 6 alcaldías (Bogotá, Medellín, Cali, Barranquilla, Cartagena y Bucaramanga). Se verificaron el 2026-10-04 con `python -m radar verify`: de 44 candidatos, 41 respondían y permitían la visita.
+Los 61 sitios están en [`sites.yaml`](sites.yaml): Presidencia, GOV.CO y datos.gov.co, 17 ministerios, 17 entidades nacionales (DIAN, Registraduría, DANE, ICBF, ICETEX, Colpensiones, superintendencias, Senado, Cámara, IDEAM y otras), 4 órganos de control (Procuraduría, Contraloría, Defensoría y Fiscalía), 8 gobernaciones y 12 alcaldías de capitales. Los 30 primeros se verificaron el 2026-10-04 con `python -m radar verify`; el 2026-12-13 se agregaron 31 más (de 35 candidatos, 4 no respondieron o su robots.txt no permite la visita; están anotados al final del archivo). Con 61 sitios la medición semanal tarda unas 3 horas, dentro del límite de 330 minutos del workflow.
 
 Excluidos en esa verificación:
 
@@ -110,7 +110,7 @@ python -m playwright install chromium
 
 python -m radar verify                                   # comprueba que los sitios respondan y robots.txt
 python -m radar run --only dian,dane                     # audita algunos sitios
-python -m radar run --origin local-co --measured-from "equipo local, Bogotá"   # audita los 30 (≈ 1,5 h)
+python -m radar run --origin local-co --measured-from "equipo local, Bogotá"   # audita los 61 (≈ 3 h)
 python -m radar recheck --only dnp --date 2026-10-04     # re-verifica una anomalía en móvil (una visita)
 python -m radar history                                  # reconstruye data/history.json
 python -m radar og                                       # regenera la imagen para compartir (web/og-image.png)
@@ -188,7 +188,7 @@ Si la web muestra "No se pudieron cargar los resultados", revisa que `data/lates
 
 ## English
 
-Weekly, automated quality audit of 30 Colombian government websites: accessibility (WCAG 2.1 AA), mobile, performance, best practices, SEO and failed resources. Results are stored as dated JSON to be published as a ranking website (phase 2, "The radar" design).
+Weekly, automated quality audit of 61 Colombian government websites: accessibility (WCAG 2.1 AA), mobile, performance, best practices, SEO and failed resources. Results are stored as dated JSON to be published as a ranking website (phase 2, "The radar" design).
 
 ### Overall score: components and weights (methodology version 2)
 
@@ -229,7 +229,7 @@ Per site and week, that adds up to 11 page loads in about 3 minutes.
 
 ### Audited and excluded sites
 
-The 30 sites are listed in `sites.yaml`. They were verified on 2026-10-04, when 41 of 44 candidates responded and allowed the visit. Three were excluded:
+The 61 sites are listed in `sites.yaml`: the presidency and state portals, 17 ministries, 17 national agencies, 4 oversight bodies, 8 governor's offices and 12 capital-city mayor's offices. The first 30 were verified on 2026-10-04 (41 of 44 candidates responded and allowed the visit); 31 more were added on 2026-12-13 (31 of 35 candidates passed). With 61 sites the weekly run takes about 3 hours, within the workflow's 330-minute limit. In December, the Tolima and Meta governor's offices, the Cúcuta mayor's office and the Judicial Branch were left out (robots.txt disallows the visit, no response, DNS failure, HTTP 504). In October three were excluded:
 
 - **MinTIC:** robots.txt returns 403.
 - **MinIgualdad:** the domain is down and does not resolve in DNS.

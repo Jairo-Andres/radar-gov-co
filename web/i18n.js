@@ -2,7 +2,7 @@
 
 export const TEXT = {
   es: {
-    pageTitle: "Radar .gov.co · Accesibilidad de 30 portales públicos de Colombia",
+    pageTitle: "Radar .gov.co · Accesibilidad de 61 portales públicos de Colombia",
     skip: "Saltar a la tabla de posiciones",
     brandLabel: "Radar .gov.co, línea Q de los proyectos de Jairo Sierra. Inicio",
     loading: "Cargando la última medición…",
@@ -140,7 +140,7 @@ export const TEXT = {
     weightsTotal: "nota total",
   },
   en: {
-    pageTitle: "Radar .gov.co · Accessibility of 30 Colombian government websites",
+    pageTitle: "Radar .gov.co · Accessibility of 61 Colombian government websites",
     skip: "Skip to the leaderboard",
     brandLabel: "Radar .gov.co, line Q of Jairo Sierra's projects. Home",
     loading: "Loading the latest scan…",
@@ -300,6 +300,7 @@ export const CATEGORY_LABEL = {
     "Ministerio": "Ministry",
     "Entidad nacional": "National agency",
     "Órgano de control": "Oversight body",
+    "Gobernación": "Governor's office",
     "Alcaldía": "Mayor's office",
     "Presidencia": "Presidency",
     "Portal del Estado": "State portal",
@@ -307,8 +308,8 @@ export const CATEGORY_LABEL = {
 };
 
 export const SECTOR_LABEL = {
-  es: { "Ministerio": "Ministerios", "Entidad nacional": "Entidades", "Órgano de control": "Control", "Alcaldía": "Alcaldías", "Portales": "Presidencia y portales", "PortalesShort": "Portales" },
-  en: { "Ministerio": "Ministries", "Entidad nacional": "Agencies", "Órgano de control": "Oversight", "Alcaldía": "Mayors", "Portales": "Presidency and portals", "PortalesShort": "Portals" },
+  es: { "Ministerio": "Ministerios", "Entidad nacional": "Entidades", "Órgano de control": "Control", "Gobernación": "Gobernaciones", "Alcaldía": "Alcaldías", "Portales": "Presidencia y portales", "PortalesShort": "Portales" },
+  en: { "Ministerio": "Ministries", "Entidad nacional": "Agencies", "Órgano de control": "Oversight", "Gobernación": "Governors", "Alcaldía": "Mayors", "Portales": "Presidency and portals", "PortalesShort": "Portals" },
 };
 
 // Explicación en lenguaje claro de las reglas de axe más comunes.

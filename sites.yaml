@@ -38,19 +38,44 @@ sites:
   - {id: alcaldia-cartagena, name: Alcaldía de Cartagena, url: "https://www.cartagena.gov.co/", category: Alcaldía}
   - {id: alcaldia-bucaramanga, name: Alcaldía de Bucaramanga, url: "https://www.bucaramanga.gov.co/", category: Alcaldía}
 
-# Reserva: también respondieron en la verificación; se pueden mover arriba para rotar la muestra.
-# - {id: mincit, name: Ministerio de Comercio, Industria y Turismo, url: "https://www.mincit.gov.co/", category: Ministerio}
-# - {id: mincultura, name: Ministerio de las Culturas, las Artes y los Saberes, url: "https://www.mincultura.gov.co/", category: Ministerio}
-# - {id: minenergia, name: Ministerio de Minas y Energía, url: "https://www.minenergia.gov.co/", category: Ministerio}
-# - {id: minciencias, name: Ministerio de Ciencia, Tecnología e Innovación, url: "https://minciencias.gov.co/", category: Ministerio}
-# - {id: mindeporte, name: Ministerio del Deporte, url: "https://www.mindeporte.gov.co/", category: Ministerio}
-# - {id: funcionpublica, name: Función Pública, url: "https://www.funcionpublica.gov.co/", category: Entidad nacional}
-# - {id: datos-gov-co, name: Portal de Datos Abiertos, url: "https://www.datos.gov.co/", category: Portal del Estado}
-# - {id: defensoria, name: Defensoría del Pueblo, url: "https://www.defensoria.gov.co/", category: Órgano de control}
-# - {id: colombiacompra, name: Colombia Compra Eficiente, url: "https://www.colombiacompra.gov.co/", category: Entidad nacional}
-# - {id: alcaldia-pereira, name: Alcaldía de Pereira, url: "https://www.pereira.gov.co/", category: Alcaldía}
-# - {id: alcaldia-manizales, name: Alcaldía de Manizales, url: "https://manizales.gov.co/", category: Alcaldía}
+  # Agregados el 2026-12-13 tras `python -m radar verify` (31 de 35 candidatos respondieron y permiten la visita).
+  - {id: datos-gov-co, name: Portal de Datos Abiertos, url: "https://www.datos.gov.co/", category: Portal del Estado}
+  - {id: mincit, name: Ministerio de Comercio, Industria y Turismo, url: "https://www.mincit.gov.co/", category: Ministerio}
+  - {id: mincultura, name: Ministerio de las Culturas, las Artes y los Saberes, url: "https://www.mincultura.gov.co/", category: Ministerio}
+  - {id: minenergia, name: Ministerio de Minas y Energía, url: "https://www.minenergia.gov.co/", category: Ministerio}
+  - {id: minciencias, name: Ministerio de Ciencia, Tecnología e Innovación, url: "https://minciencias.gov.co/", category: Ministerio}
+  - {id: mindeporte, name: Ministerio del Deporte, url: "https://www.mindeporte.gov.co/", category: Ministerio}
+  - {id: funcionpublica, name: Función Pública, url: "https://www.funcionpublica.gov.co/", category: Entidad nacional}
+  - {id: colombiacompra, name: Colombia Compra Eficiente, url: "https://www.colombiacompra.gov.co/", category: Entidad nacional}
+  - {id: icetex, name: ICETEX, url: "https://web.icetex.gov.co/", category: Entidad nacional}
+  - {id: colpensiones, name: Colpensiones, url: "https://www.colpensiones.gov.co/", category: Entidad nacional}
+  - {id: senado, name: Senado de la República, url: "https://www.senado.gov.co/", category: Entidad nacional}
+  - {id: camara, name: Cámara de Representantes, url: "https://www.camara.gov.co/", category: Entidad nacional}
+  - {id: superfinanciera, name: Superintendencia Financiera, url: "https://www.superfinanciera.gov.co/", category: Entidad nacional}
+  - {id: supersociedades, name: Superintendencia de Sociedades, url: "https://www.supersociedades.gov.co/", category: Entidad nacional}
+  - {id: ideam, name: IDEAM, url: "https://www.ideam.gov.co/", category: Entidad nacional}
+  - {id: defensoria, name: Defensoría del Pueblo, url: "https://www.defensoria.gov.co/", category: Órgano de control}
+  - {id: fiscalia, name: Fiscalía General de la Nación, url: "https://www.fiscalia.gov.co/", category: Órgano de control}
+  - {id: gob-antioquia, name: Gobernación de Antioquia, url: "https://antioquia.gov.co/", category: Gobernación}
+  - {id: gob-cundinamarca, name: Gobernación de Cundinamarca, url: "https://www.cundinamarca.gov.co/", category: Gobernación}
+  - {id: gob-valle, name: Gobernación del Valle del Cauca, url: "https://www.valledelcauca.gov.co/", category: Gobernación}
+  - {id: gob-atlantico, name: Gobernación del Atlántico, url: "https://www.atlantico.gov.co/", category: Gobernación}
+  - {id: gob-santander, name: Gobernación de Santander, url: "https://www.santander.gov.co/", category: Gobernación}
+  - {id: gob-bolivar, name: Gobernación de Bolívar, url: "https://www.bolivar.gov.co/", category: Gobernación}
+  - {id: gob-boyaca, name: Gobernación de Boyacá, url: "https://www.boyaca.gov.co/", category: Gobernación}
+  - {id: gob-narino, name: Gobernación de Nariño, url: "https://narino.gov.co/", category: Gobernación}
+  - {id: alcaldia-pereira, name: Alcaldía de Pereira, url: "https://www.pereira.gov.co/", category: Alcaldía}
+  - {id: alcaldia-manizales, name: Alcaldía de Manizales, url: "https://manizales.gov.co/", category: Alcaldía}
+  - {id: alcaldia-ibague, name: Alcaldía de Ibagué, url: "https://www.ibague.gov.co/", category: Alcaldía}
+  - {id: alcaldia-villavicencio, name: Alcaldía de Villavicencio, url: "https://www.villavicencio.gov.co/", category: Alcaldía}
+  - {id: alcaldia-santamarta, name: Alcaldía de Santa Marta, url: "https://www.santamarta.gov.co/", category: Alcaldía}
+  - {id: alcaldia-pasto, name: Alcaldía de Pasto, url: "https://www.pasto.gov.co/", category: Alcaldía}
 
+# Excluidos en la verificación del 2026-12-13:
+#   gob-tolima (https://www.tolima.gov.co/): robots.txt no permite visitar la página de inicio
+#   gob-meta (https://www.meta.gov.co/): no respondió (tiempo de espera agotado)
+#   alcaldia-cucuta (https://www.cucuta.gov.co/): el dominio no resuelve (DNS)
+#   ramajudicial (https://www.ramajudicial.gov.co/): respondió HTTP 504
 # Excluidos en la verificación del 2026-10-04:
 #   mintic: robots.txt responde 403 (se asume que no permite la visita)
 #   minigualdad: el dominio no resuelve (DNS)
