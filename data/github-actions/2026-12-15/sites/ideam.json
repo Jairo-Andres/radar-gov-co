@@ -1,0 +1,453 @@
+{
+  "id": "ideam",
+  "name": "IDEAM",
+  "category": "Entidad nacional",
+  "url": "https://www.ideam.gov.co/",
+  "audited_at": "2026-12-15T10:49:39+00:00",
+  "status": "parcial",
+  "pages": [
+    {
+      "url": "https://www.ideam.gov.co/",
+      "final_url": "https://www.ideam.gov.co/",
+      "status": 200,
+      "load_ms": 5679,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".nolink"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              ".mb-3.col-md-3:nth-child(1) > div:nth-child(1) > div > a[hreflang=\"es\"]",
+              ".mb-3.col-md-3:nth-child(2) > div:nth-child(1) > div > a[hreflang=\"es\"]",
+              ".mb-3.col-md-3:nth-child(3) > div:nth-child(1) > div > a[hreflang=\"es\"]"
+            ]
+          },
+          {
+            "rule": "aria-hidden-focus",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-hidden-focus)",
+            "help_en": "ARIA hidden element must not be focusable or contain focusable elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-hidden-focus?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sf-multicolumn"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/ideam-desktop.jpg"
+    },
+    {
+      "url": "https://www.ideam.gov.co/transparencia",
+      "final_url": "https://www.ideam.gov.co/transparencia",
+      "status": 200,
+      "load_ms": 927,
+      "axe": {
+        "score": 84,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".nolink"
+            ]
+          },
+          {
+            "rule": "aria-hidden-focus",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-hidden-focus)",
+            "help_en": "ARIA hidden element must not be focusable or contain focusable elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-hidden-focus?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sf-multicolumn"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.ideam.gov.co/atencion-y-servicios-a-la-ciudadania",
+      "final_url": "https://www.ideam.gov.co/atencion-y-servicios-a-la-ciudadania",
+      "status": 200,
+      "load_ms": 2102,
+      "axe": {
+        "score": 84,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".nolink"
+            ]
+          },
+          {
+            "rule": "aria-hidden-focus",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-hidden-focus)",
+            "help_en": "ARIA hidden element must not be focusable or contain focusable elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-hidden-focus?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sf-multicolumn"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.ideam.gov.co/",
+      "final_url": "https://www.ideam.gov.co/",
+      "status": 200,
+      "load_ms": 8678,
+      "axe": {
+        "score": 88,
+        "violations": [
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              ".mb-3.col-md-3:nth-child(1) > div:nth-child(1) > div > a[hreflang=\"es\"]",
+              ".mb-3.col-md-3:nth-child(2) > div:nth-child(1) > div > a[hreflang=\"es\"]",
+              ".mb-3.col-md-3:nth-child(3) > div:nth-child(1) > div > a[hreflang=\"es\"]"
+            ]
+          },
+          {
+            "rule": "aria-hidden-focus",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-hidden-focus)",
+            "help_en": "ARIA hidden element must not be focusable or contain focusable elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-hidden-focus?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#slick-slide01"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/ideam-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 2,
+      "categories": {
+        "performance": 35,
+        "accessibility": 96,
+        "best_practices": 69,
+        "seo": 85
+      },
+      "metrics": {
+        "fcp_ms": 8611,
+        "lcp_ms": 25419,
+        "tbt_ms": 217,
+        "cls": 0.345,
+        "speed_index_ms": 10512
+      },
+      "performance_runs": [
+        35,
+        35
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-size-responsive",
+            "title": "Muestra imágenes con una resolución baja"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 2,
+      "categories": {
+        "performance": 56,
+        "accessibility": 90,
+        "best_practices": 69,
+        "seo": 85
+      },
+      "metrics": {
+        "fcp_ms": 2412,
+        "lcp_ms": 5803,
+        "tbt_ms": 0,
+        "cls": 0.086,
+        "speed_index_ms": 4752
+      },
+      "performance_runs": [
+        56,
+        57
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-allowed-attr",
+            "title": "Los atributos `[aria-*]` no se corresponden con sus funciones"
+          },
+          {
+            "id": "aria-hidden-focus",
+            "title": "Los elementos `[aria-hidden=\"true\"]` contienen elementos descendientes seleccionables"
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-aspect-ratio",
+            "title": "Muestra imágenes con una relación de aspecto incorrecta"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [
+    "Lighthouse (mobile): 1 de 3 corridas no pudieron analizar la página",
+    "Lighthouse (desktop): 1 de 3 corridas no pudieron analizar la página"
+  ],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 3,
+    "cases": 10,
+    "criteria": [
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "aria-allowed-attr",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+        "cases": 3
+      },
+      {
+        "rule": "aria-hidden-focus",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-hidden-focus)",
+        "cases": 3
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 4
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 88,
+    "mobile": 35,
+    "performance": 56,
+    "best_practices": 69,
+    "seo": 85,
+    "failed_resources": 100,
+    "overall": 72
+  },
+  "light": "amarillo"
+}

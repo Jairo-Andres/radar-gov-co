@@ -1,0 +1,18 @@
+{
+  "id": "fiscalia",
+  "name": "Fiscalía General de la Nación",
+  "category": "Órgano de control",
+  "url": "https://www.fiscalia.gov.co/",
+  "audited_at": "2026-12-15T11:00:46+00:00",
+  "status": "omitido_robots",
+  "pages": [],
+  "mobile": null,
+  "lighthouse": {
+    "mobile": null,
+    "desktop": null
+  },
+  "errors": [
+    "no se pudo leer robots.txt; se omite por prudencia"
+  ],
+  "robots": "robots.txt no disponible (Page.goto: Timeout 45000ms exceeded.)"
+}

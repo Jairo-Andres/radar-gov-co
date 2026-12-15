@@ -1,0 +1,305 @@
+{
+  "id": "gob-boyaca",
+  "name": "Gobernación de Boyacá",
+  "category": "Gobernación",
+  "url": "https://www.boyaca.gov.co/",
+  "audited_at": "2026-12-15T11:19:38+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.boyaca.gov.co/",
+      "final_url": "https://www.boyaca.gov.co/",
+      "status": 403,
+      "load_ms": 719,
+      "axe": {
+        "score": 90,
+        "violations": [
+          {
+            "rule": "meta-refresh",
+            "impact": "critical",
+            "criteria": [
+              "2.2.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 2.2.1 (regla meta-refresh)",
+            "help_en": "Delayed refresh under 20 hours must not be used",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/meta-refresh?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "meta[http-equiv=\"refresh\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.boyaca.gov.co/",
+          "status": 403,
+          "type": "document",
+          "first_party": true,
+          "kind": "blocked"
+        }
+      ],
+      "third_party_failures": 2,
+      "viewport": "desktop",
+      "screenshot": "screenshots/gob-boyaca-desktop.jpg"
+    },
+    {
+      "url": "https://www.boyaca.gov.co/",
+      "final_url": "https://www.boyaca.gov.co/",
+      "status": 403,
+      "load_ms": 820,
+      "axe": {
+        "score": 90,
+        "violations": [
+          {
+            "rule": "meta-refresh",
+            "impact": "critical",
+            "criteria": [
+              "2.2.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 2.2.1 (regla meta-refresh)",
+            "help_en": "Delayed refresh under 20 hours must not be used",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/meta-refresh?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "meta[http-equiv=\"refresh\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.boyaca.gov.co/",
+          "status": 403,
+          "type": "document",
+          "first_party": true,
+          "kind": "blocked"
+        }
+      ],
+      "third_party_failures": 2,
+      "viewport": "mobile",
+      "screenshot": "screenshots/gob-boyaca-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 80,
+        "accessibility": 93,
+        "best_practices": 92,
+        "seo": 50
+      },
+      "metrics": {
+        "fcp_ms": 980,
+        "lcp_ms": 2314,
+        "tbt_ms": 731,
+        "cls": 0.001,
+        "speed_index_ms": 980
+      },
+      "performance_runs": [
+        80,
+        80,
+        81
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "interactive",
+            "title": "Tiempo necesario para interactuar"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Latencia potencial máxima de la primera interacción"
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce el contenido JavaScript que no se use"
+          },
+          {
+            "id": "bf-cache",
+            "title": "La página ha impedido la restauración de la caché de páginas completas"
+          },
+          {
+            "id": "redirects",
+            "title": "Evita que haya varias redirecciones de página"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "meta-refresh",
+            "title": "El documento usa `<meta http-equiv=\"refresh\">`"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-size-responsive",
+            "title": "Muestra imágenes con una resolución baja"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          },
+          {
+            "id": "valid-source-maps",
+            "title": "No hay mapas de origen para JavaScript propio de gran tamaño"
+          }
+        ],
+        "seo": [
+          {
+            "id": "is-crawlable",
+            "title": "Se ha bloqueado la indexación de la página"
+          },
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "http-status-code",
+            "title": "El código de estado HTTP de la página no es válido"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 100,
+        "accessibility": 93,
+        "best_practices": 96,
+        "seo": 50
+      },
+      "metrics": {
+        "fcp_ms": 284,
+        "lcp_ms": 569,
+        "tbt_ms": 71,
+        "cls": 0,
+        "speed_index_ms": 393
+      },
+      "performance_runs": [
+        100,
+        100,
+        99
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce el contenido JavaScript que no se use"
+          },
+          {
+            "id": "bf-cache",
+            "title": "La página ha impedido la restauración de la caché de páginas completas"
+          },
+          {
+            "id": "redirects",
+            "title": "Evita que haya varias redirecciones de página"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "meta-refresh",
+            "title": "El documento usa `<meta http-equiv=\"refresh\">`"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          },
+          {
+            "id": "valid-source-maps",
+            "title": "No hay mapas de origen para JavaScript propio de gran tamaño"
+          }
+        ],
+        "seo": [
+          {
+            "id": "is-crawlable",
+            "title": "Se ha bloqueado la indexación de la página"
+          },
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "http-status-code",
+            "title": "El código de estado HTTP de la página no es válido"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 1,
+  "wcag": {
+    "rules_count": 1,
+    "cases": 1,
+    "criteria": [
+      "2.2.1"
+    ],
+    "rules": [
+      {
+        "rule": "meta-refresh",
+        "impact": "critical",
+        "criteria": [
+          "2.2.1"
+        ],
+        "description": "No cumple el criterio WCAG 2.2.1 (regla meta-refresh)",
+        "cases": 1
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 4,
+  "scores": {
+    "accessibility": 92,
+    "mobile": 80,
+    "performance": 100,
+    "best_practices": 94,
+    "seo": 50,
+    "failed_resources": 100,
+    "overall": 88
+  },
+  "light": "verde"
+}

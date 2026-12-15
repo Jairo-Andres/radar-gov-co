@@ -1,0 +1,543 @@
+{
+  "id": "mincit",
+  "name": "Ministerio de Comercio",
+  "category": "Ministerio",
+  "url": "https://www.mincit.gov.co/",
+  "audited_at": "2026-12-15T09:47:25+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.mincit.gov.co/",
+      "final_url": "https://www.mincit.gov.co/inicio",
+      "status": 200,
+      "load_ms": 5455,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 2,
+            "examples": [
+              ".dots-style-1 > .owl-dots > .owl-dot[role=\"button\"]:nth-child(1)",
+              ".dots-style-1 > .owl-dots > .owl-dot[role=\"button\"]:nth-child(2)"
+            ]
+          },
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+            "help_en": "Elements must only use permitted ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=axeAPI",
+            "elements": 2,
+            "examples": [
+              ".nav-primary > .owl-nav > .owl-prev[role=\"presentation\"][type=\"button\"]",
+              ".nav-primary > .owl-nav > .owl-next[role=\"presentation\"][type=\"button\"]"
+            ]
+          },
+          {
+            "rule": "list",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+            "help_en": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".custom-indicators"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/mincit-desktop.jpg"
+    },
+    {
+      "url": "https://www.mincit.gov.co/transparencia-y-acceso-informacion-publica",
+      "final_url": "https://www.mincit.gov.co/transparencia-y-acceso-a-la-informacion-publica",
+      "status": 200,
+      "load_ms": 3133,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#accordionDefault"
+            ]
+          },
+          {
+            "rule": "nested-interactive",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+            "help_en": "Interactive controls must not be nested",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI",
+            "elements": 10,
+            "examples": [
+              "#accordion75077",
+              "#accordion75076",
+              "#accordion75075"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 9,
+            "examples": [
+              "a[href$=\"conozco-mas\"]",
+              ".mb-12 > strong:nth-child(2) > a[target=\"_blank\"]",
+              "strong:nth-child(3) > a[target=\"_blank\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.mincit.gov.co/servicio-ciudadano",
+      "final_url": "https://www.mincit.gov.co/servicio-ciudadano",
+      "status": 200,
+      "load_ms": 1563,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.mincit.gov.co/",
+      "final_url": "https://www.mincit.gov.co/inicio",
+      "status": 200,
+      "load_ms": 9717,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              ".dots-style-1 > .owl-dots > .active.owl-dot[role=\"button\"]",
+              ".dots-style-1 > .owl-dots > .owl-dot[role=\"button\"]:nth-child(2)",
+              ".dots-style-1 > .owl-dots > .owl-dot[role=\"button\"]:nth-child(3)"
+            ]
+          },
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+            "help_en": "Elements must only use permitted ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=axeAPI",
+            "elements": 2,
+            "examples": [
+              ".nav-primary > .owl-nav > .owl-prev[role=\"presentation\"][type=\"button\"]",
+              ".nav-primary > .owl-nav > .owl-next[role=\"presentation\"][type=\"button\"]"
+            ]
+          },
+          {
+            "rule": "list",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+            "help_en": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".custom-indicators"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/mincit-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": true,
+    "scroll_width": 694,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      694,
+      694
+    ],
+    "evidence": {
+      "offenders": [
+        {
+          "selector": "span",
+          "right_px": 684,
+          "width_px": 17
+        },
+        {
+          "selector": "span",
+          "right_px": 647,
+          "width_px": 17
+        },
+        {
+          "selector": "span",
+          "right_px": 610,
+          "width_px": 17
+        },
+        {
+          "selector": "span",
+          "right_px": 573,
+          "width_px": 17
+        },
+        {
+          "selector": "span",
+          "right_px": 536,
+          "width_px": 17
+        }
+      ],
+      "screenshot": "screenshots/mincit-mobile-overflow.jpg"
+    },
+    "overflow_px": 304
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 40,
+        "accessibility": 84,
+        "best_practices": 88,
+        "seo": 83
+      },
+      "metrics": {
+        "fcp_ms": 4563,
+        "lcp_ms": 21255,
+        "tbt_ms": 74,
+        "cls": 0.325,
+        "speed_index_ms": 11683
+      },
+      "performance_runs": [
+        40,
+        40,
+        40
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "button-name",
+            "title": "Los botones no tienen nombres accesibles"
+          },
+          {
+            "id": "aria-prohibited-attr",
+            "title": "Los elementos usan atributos ARIA prohibidos"
+          },
+          {
+            "id": "list",
+            "title": "Las listas no contienen únicamente elementos `<li>` y elementos que admiten secuencias de comandos (`<script>` y `<template>`)."
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          },
+          {
+            "id": "presentation-role-conflict",
+            "title": "Los elementos con `role=\"none\"` o `role=\"presentation\"` tienen conflictos"
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Los elementos con etiquetas de texto visibles no tienen nombres accesibles que coincidan."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-aspect-ratio",
+            "title": "Muestra imágenes con una relación de aspecto incorrecta"
+          },
+          {
+            "id": "image-size-responsive",
+            "title": "Muestra imágenes con una resolución baja"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          },
+          {
+            "id": "robots-txt",
+            "title": "robots.txt no es válido"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 61,
+        "accessibility": 88,
+        "best_practices": 92,
+        "seo": 83
+      },
+      "metrics": {
+        "fcp_ms": 1631,
+        "lcp_ms": 3397,
+        "tbt_ms": 0,
+        "cls": 0.148,
+        "speed_index_ms": 4376
+      },
+      "performance_runs": [
+        61,
+        61,
+        61
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "button-name",
+            "title": "Los botones no tienen nombres accesibles"
+          },
+          {
+            "id": "aria-prohibited-attr",
+            "title": "Los elementos usan atributos ARIA prohibidos"
+          },
+          {
+            "id": "list",
+            "title": "Las listas no contienen únicamente elementos `<li>` y elementos que admiten secuencias de comandos (`<script>` y `<template>`)."
+          },
+          {
+            "id": "presentation-role-conflict",
+            "title": "Los elementos con `role=\"none\"` o `role=\"presentation\"` tienen conflictos"
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Los elementos con etiquetas de texto visibles no tienen nombres accesibles que coincidan."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-aspect-ratio",
+            "title": "Muestra imágenes con una relación de aspecto incorrecta"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          },
+          {
+            "id": "robots-txt",
+            "title": "robots.txt no es válido"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 6,
+    "cases": 29,
+    "criteria": [
+      "1.3.1",
+      "1.4.3",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "aria-required-children",
+        "impact": "critical",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+        "cases": 1
+      },
+      {
+        "rule": "button-name",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+        "cases": 6
+      },
+      {
+        "rule": "aria-prohibited-attr",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+        "cases": 2
+      },
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 9
+      },
+      {
+        "rule": "list",
+        "impact": "serious",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+        "cases": 1
+      },
+      {
+        "rule": "nested-interactive",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+        "cases": 10
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 85,
+    "mobile": 0,
+    "performance": 61,
+    "best_practices": 90,
+    "seo": 83,
+    "failed_resources": 100,
+    "overall": 66
+  },
+  "light": "amarillo"
+}

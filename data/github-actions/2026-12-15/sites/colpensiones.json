@@ -1,0 +1,1981 @@
+{
+  "id": "colpensiones",
+  "name": "Colpensiones",
+  "category": "Entidad nacional",
+  "url": "https://www.colpensiones.gov.co/",
+  "audited_at": "2026-12-15T10:22:41+00:00",
+  "status": "parcial",
+  "pages": [
+    {
+      "url": "https://www.colpensiones.gov.co/",
+      "final_url": "https://www.colpensiones.gov.co/",
+      "status": 200,
+      "load_ms": 3892,
+      "axe": {
+        "score": 65,
+        "violations": [
+          {
+            "rule": "image-alt",
+            "impact": "critical",
+            "criteria": [
+              "1.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+            "help_en": "Images must have alternative text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              ".mille-menu-item:nth-child(2) > a[target=\"_blank\"] > img",
+              "a[href=\"https://wa.me/573169459307\"][target=\"_blank\"] > img",
+              "#btnChat > img"
+            ]
+          },
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".inner-logo-box.hidden-sm.hidden-xs > .bloqueZona1.tipoDisplay > .tablaBloque12.tabla1 > .contenido1 > .searchBox.mb-1 > form > .searchButton[type=\"submit\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 7,
+            "examples": [
+              ".titulo-segmento-top > a[href=\"#\"]",
+              ".mille-menu-item:nth-child(2) > a[target=\"_blank\"]",
+              "a[href=\"https://wa.me/573169459307\"][target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".inner-logo-box.hidden-sm.hidden-xs > .bloqueZona1.tipoDisplay > .tablaBloque12.tabla1 > .contenido1 > .searchBox.mb-1 > form > .searchInput[placeholder=\"Buscar\"][type=\"search\"]"
+            ]
+          },
+          {
+            "rule": "meta-viewport",
+            "impact": "moderate",
+            "criteria": [
+              "1.4.4"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.4 (regla meta-viewport)",
+            "help_en": "Zooming and scaling must not be disabled",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/meta-viewport?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "meta[name=\"viewport\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/bloque10.png",
+          "status": 403,
+          "type": "image",
+          "first_party": true,
+          "kind": "blocked"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/govco.min.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/icono_colpensiones.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/vargenerales.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/animate.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Bloques/img/1200x400.gif",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/js/user.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.woff2?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/default/js/global.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/bootstrap/3.3.7/js/bootstrap.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/vozme/vozme.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.woff?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/jqueryui/1.12.1/jquery-ui.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.ttf?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/slick/1.6.0/slick.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/jqueryValidate/1.12.0/src/localization/messages_es.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/calendar/jquery-timepicker/1.4.4/jquery-ui-timepicker-addon.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Bloques/js/slick-animation.min.js?nxcache=1797330172",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Bloques/js/bloqueDynamic.js?nxcache=1797330172",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_AfiliateAhora.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_DobleAsesor_a.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_HistoriaLaboral.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/Icono-CasaDamnificada.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/BoletinDelEmpleador_BotonEditorial_Icono.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_DescargaCertificados.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/galeria3196.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/galeria3198.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/galeria3195.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Bloques/img/400x400.gif",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/galeria4349.jpg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_TeLLamamos.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_PuntosAtencion.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_DescargaNuestraApp.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/whatsappBN.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/Vigilado.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/mintrabajo.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/marca_pais.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/error.php?code=404&showErrorPage=1",
+          "status": 404,
+          "type": "xhr",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/colpensiones-desktop.jpg"
+    },
+    {
+      "url": "https://www.colpensiones.gov.co/publicaciones/3509/atencion-para-personas-en-situacion-de-discapacidad-auditiva/",
+      "final_url": "https://www.colpensiones.gov.co/publicaciones/3509/atencion-para-personas-en-situacion-de-discapacidad-auditiva/",
+      "status": 200,
+      "load_ms": 1259,
+      "axe": {
+        "score": 59,
+        "violations": [
+          {
+            "rule": "image-alt",
+            "impact": "critical",
+            "criteria": [
+              "1.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+            "help_en": "Images must have alternative text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              ".mille-menu-item:nth-child(2) > a[target=\"_blank\"] > img",
+              "a[href=\"https://wa.me/573169459307\"][target=\"_blank\"] > img",
+              "#btnChat > img"
+            ]
+          },
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".inner-logo-box.hidden-sm.hidden-xs > .bloqueZona1.tipoDisplay > .tablaBloque12.tabla1 > .contenido1 > .searchBox.mb-1 > .search-intro[action=\"/publicaciones/buscar/\"] > .searchButton[type=\"submit\"]"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              ".inner-logo-box.hidden-sm.hidden-xs > .bloqueZona1.tipoDisplay > .tablaBloque12.tabla1 > .contenido1 > .searchBox.mb-1 > .search-intro[action=\"/publicaciones/buscar/\"] > .searchInput[placeholder=\"Busc",
+              ".subtitulo-colpensiones",
+              ".card-video.col-md-4:nth-child(1) > h3"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 8,
+            "examples": [
+              ".block-options > a:nth-child(4)",
+              ".titulo-segmento-top > a[href=\"#\"]",
+              ".mille-menu-item:nth-child(2) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "list",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+            "help_en": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".col-lg-7 > .nav-pills.nav"
+            ]
+          },
+          {
+            "rule": "meta-viewport",
+            "impact": "moderate",
+            "criteria": [
+              "1.4.4"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.4 (regla meta-viewport)",
+            "help_en": "Zooming and scaling must not be disabled",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/meta-viewport?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "meta[name=\"viewport\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/js/user.js",
+          "status": 403,
+          "type": "script",
+          "first_party": true,
+          "kind": "blocked"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/icons/Govco-icons.woff2",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Medium.woff2",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Bold.woff2",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Regular.woff2",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.woff2?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-ExtraBold.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Italic.woff2",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/icons/Govco-icons.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Medium.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Bold.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Regular.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.woff?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-ExtraBold.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Italic.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/icons/Govco-icons.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Bold.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Medium.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Regular.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.ttf?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Italic.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/dataTable/1.10.16/ext/Responsive-2.2.1/js/dataTables.responsive.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/dataTable/1.10.16/js/dataTables.bootstrap.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/dataTable/1.10.16/js/jquery.dataTables.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/default/js/global.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/vozme/vozme.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/bootstrap/3.3.7/js/bootstrap.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/dataTable/1.10.16/ext/Responsive-2.2.1/js/responsive.bootstrap.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/jqueryui/1.12.1/jquery-ui.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/jqueryValidate/1.12.0/src/localization/messages_es.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/calendar/jquery-timepicker/1.4.4/jquery-ui-timepicker-addon.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Publicaciones/js/user.js?nxcache=1795628143",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/Interna_discapacidad_4.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/atencion_personas_discapacidad_icono.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/atencion_personas_discapacidad_icono_1.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/atencion_personas_discapacidad_icono_2.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/atencion_personas_discapacidad_icono_3.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/atencion_personas_discapacidad_icono_4.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/Interna_discapacidad_3.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/atencion_personas_discapacidad_icono_5.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/Interna_discapacidad_2.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_TeLLamamos.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_PuntosAtencion.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/error.php?code=404&showErrorPage=1",
+          "status": 404,
+          "type": "xhr",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.colpensiones.gov.co/publicaciones/3017/transparencia-y-acceso-a-la-informacion-publica/",
+      "final_url": "https://www.colpensiones.gov.co/publicaciones/3017/transparencia-y-acceso-a-la-informacion-publica/",
+      "status": 200,
+      "load_ms": 1111,
+      "axe": {
+        "score": 43,
+        "violations": [
+          {
+            "rule": "image-alt",
+            "impact": "critical",
+            "criteria": [
+              "1.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+            "help_en": "Images must have alternative text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+            "elements": 7,
+            "examples": [
+              "#collapseOne > .panel-body > .visible-lg.col-xs-2 > .mx-auto.w-50",
+              ".mille-menu-item:nth-child(2) > a[target=\"_blank\"] > img",
+              "a[href=\"https://wa.me/573169459307\"][target=\"_blank\"] > img"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 2,
+            "examples": [
+              "#contenedorTransparencia",
+              "#accordion"
+            ]
+          },
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 2,
+            "examples": [
+              ".inner-logo-box.hidden-sm.hidden-xs > .bloqueZona1.tipoDisplay > .tablaBloque12.tabla1 > .contenido1 > .searchBox.mb-1 > .search-intro[action=\"/publicaciones/buscar/\"] > .searchButton[type=\"submit\"]",
+              "#btn_menu"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 10,
+            "examples": [
+              ".inner-logo-box.hidden-sm.hidden-xs > .bloqueZona1.tipoDisplay > .tablaBloque12.tabla1 > .contenido1 > .searchBox.mb-1 > .search-intro[action=\"/publicaciones/buscar/\"] > .searchInput[placeholder=\"Busc",
+              "a[aria-controls=\"collapseOne\"]",
+              "a[aria-controls=\"collapseTwo\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 8,
+            "examples": [
+              ".block-options > a:nth-child(4)",
+              "a[href=\"//\"]",
+              ".mille-menu-item:nth-child(2) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "nested-interactive",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+            "help_en": "Interactive controls must not be nested",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              "#headingOne",
+              "#headingTwo",
+              "#headingGuia3"
+            ]
+          },
+          {
+            "rule": "list",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+            "help_en": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".col-lg-7 > .nav-pills.nav"
+            ]
+          },
+          {
+            "rule": "meta-viewport",
+            "impact": "moderate",
+            "criteria": [
+              "1.4.4"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.4 (regla meta-viewport)",
+            "help_en": "Zooming and scaling must not be disabled",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/meta-viewport?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "meta[name=\"viewport\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Regular.woff2",
+          "status": 403,
+          "type": "font",
+          "first_party": true,
+          "kind": "blocked"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-SemiBold.woff2",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Italic.woff2",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.woff2?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-ExtraBold.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-SemiBold.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/icons/Govco-icons.woff2",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Italic.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Regular.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.woff?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-ExtraBold.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-SemiBold.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/icons/Govco-icons.woff",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Italic.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/Montserrat/Montserrat-Regular.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.ttf?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts/icons/Govco-icons.ttf",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/dataTable/1.10.16/ext/Responsive-2.2.1/js/dataTables.responsive.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/dataTable/1.10.16/ext/Responsive-2.2.1/js/responsive.bootstrap.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/jqueryui/1.12.1/jquery-ui.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/jqueryValidate/1.12.0/src/localization/messages_es.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/calendar/jquery-timepicker/1.4.4/jquery-ui-timepicker-addon.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Publicaciones/js/user.js?nxcache=1795120286",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/img/iconos/svg/icono_transparencia-54.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/img/iconos/svg/icono_transparencia-55.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/img/iconos/svg/icono_transparencia-56.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/PubEspeciales2/transparencia/transparencia.json",
+          "status": null,
+          "type": "xhr",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/BEPS-sorteos-leyes.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/BEPS-sorteos-ganacias.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/personas.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/img/iconos/svg/icono-51.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_TeLLamamos.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_PuntosAtencion.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/icono_colpensiones.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/BEPS-sorteos-asesoria-01.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/empleador-manos-ayuda.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/BEPS-sorteos-documentacion.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/rostros-personas.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/pensiones_afiliacion_certificados.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/error.php?code=404&showErrorPage=1",
+          "status": 404,
+          "type": "xhr",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.colpensiones.gov.co/",
+      "final_url": "https://www.colpensiones.gov.co/",
+      "status": 200,
+      "load_ms": 4634,
+      "axe": {
+        "score": 55,
+        "violations": [
+          {
+            "rule": "image-alt",
+            "impact": "critical",
+            "criteria": [
+              "1.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+            "help_en": "Images must have alternative text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              ".mille-menu-item:nth-child(2) > a[target=\"_blank\"] > img",
+              "a[href=\"https://wa.me/573169459307\"][target=\"_blank\"] > img",
+              "#btnChat > img"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#menu_mobile_box"
+            ]
+          },
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".col-sm-8 > .bloqueZona1.tipoDisplay > .tablaBloque12.tabla1 > .contenido1 > .searchBox.mb-1 > form > .searchButton[type=\"submit\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 7,
+            "examples": [
+              ".titulo-segmento-top > a[href=\"#\"]",
+              ".mille-menu-item:nth-child(2) > a[target=\"_blank\"]",
+              "a[href=\"https://wa.me/573169459307\"][target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 2,
+            "examples": [
+              ".col-sm-8 > .bloqueZona1.tipoDisplay > .tablaBloque12.tabla1 > .contenido1 > .searchBox.mb-1 > form > .searchInput[placeholder=\"Buscar\"][type=\"search\"]",
+              ".btn-round"
+            ]
+          },
+          {
+            "rule": "meta-viewport",
+            "impact": "moderate",
+            "criteria": [
+              "1.4.4"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.4 (regla meta-viewport)",
+            "help_en": "Zooming and scaling must not be disabled",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/meta-viewport?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "meta[name=\"viewport\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/bloque10.png",
+          "status": 403,
+          "type": "image",
+          "first_party": true,
+          "kind": "blocked"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/fonts.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/animate.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/vargenerales.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/css/govco.min.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/icono_colpensiones.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Bloques/img/1200x400.gif",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.woff2?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_AfiliateAhora.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/web/portal/js/user.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/bootstrap/3.3.7/js/bootstrap.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/default/js/global.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/vozme/vozme.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.woff?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/jqueryui/1.12.1/jquery-ui.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/slick/1.6.0/slick.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/jqueryValidate/1.12.0/src/localization/messages_es.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/fontawesome/4.6.3/fonts/fontawesome-webfont.ttf?v=4.6.3",
+          "status": null,
+          "type": "font",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/media/plugins/calendar/jquery-timepicker/1.4.4/jquery-ui-timepicker-addon.min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Bloques/js/bloqueDynamic.js?nxcache=1797330220",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Bloques/js/slick-animation.min.js?nxcache=1797330220",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_DobleAsesor_a.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_HistoriaLaboral.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/BoletinDelEmpleador_BotonEditorial_Icono.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/Icono-CasaDamnificada.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_DescargaCertificados.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/galeria3196.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/galeria3198.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/galeria3195.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/galeria4349.jpg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/mod/Bloques/img/400x400.gif",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_TeLLamamos.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_PuntosAtencion.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/80INS_IconoHome_DescargaNuestraApp.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/images/icons/whatsappBN.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/Vigilado.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/mintrabajo.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/info/rpm/media/marca_pais.svg",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_EMPTY_RESPONSE",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.colpensiones.gov.co/error.php?code=404&showErrorPage=1",
+          "status": 404,
+          "type": "xhr",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/colpensiones-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 1,
+      "categories": {
+        "performance": 62,
+        "accessibility": 75,
+        "best_practices": 92,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 5822,
+        "lcp_ms": 6160,
+        "tbt_ms": 38,
+        "cls": 0.021,
+        "speed_index_ms": 6306
+      },
+      "performance_runs": [
+        62
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "interactive",
+            "title": "Tiempo necesario para interactuar"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-required-children",
+            "title": "A los elementos con un `[role]` ARIA que requieren que los elementos secundarios contengan un `[role]` específico les faltan algunos o todos los elementos secundarios necesarios."
+          },
+          {
+            "id": "button-name",
+            "title": "Los botones no tienen nombres accesibles"
+          },
+          {
+            "id": "meta-viewport",
+            "title": "El atributo `[user-scalable=\"no\"]` se usa en el elemento `<meta name=\"viewport\">` o el valor del atributo `[maximum-scale]` es inferior a 5."
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          },
+          {
+            "id": "heading-order",
+            "title": "Los elementos de encabezado no aparecen en orden secuencial descendente"
+          },
+          {
+            "id": "skip-link",
+            "title": "Los enlaces de salto no son enfocables."
+          },
+          {
+            "id": "landmark-one-main",
+            "title": "El documento no tiene un punto de referencia principal."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": null
+  },
+  "errors": [
+    "Lighthouse (mobile): 2 de 3 corridas no pudieron analizar la página",
+    "Lighthouse (desktop): 3 de 3 corridas no pudieron analizar la página"
+  ],
+  "robots": "ok",
+  "failed_resources_unverified": 89,
+  "wcag": {
+    "rules_count": 8,
+    "cases": 83,
+    "criteria": [
+      "1.1.1",
+      "1.3.1",
+      "1.4.3",
+      "1.4.4",
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "aria-required-children",
+        "impact": "critical",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+        "cases": 3
+      },
+      {
+        "rule": "button-name",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+        "cases": 4
+      },
+      {
+        "rule": "image-alt",
+        "impact": "critical",
+        "criteria": [
+          "1.1.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+        "cases": 19
+      },
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 23
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 23
+      },
+      {
+        "rule": "list",
+        "impact": "serious",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+        "cases": 2
+      },
+      {
+        "rule": "nested-interactive",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+        "cases": 6
+      },
+      {
+        "rule": "meta-viewport",
+        "impact": "moderate",
+        "criteria": [
+          "1.4.4"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.4 (regla meta-viewport)",
+        "cases": 3
+      }
+    ]
+  },
+  "failed_resources_first_party": 1,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 65,
+    "mobile": 62,
+    "performance": null,
+    "best_practices": 92,
+    "seo": 100,
+    "failed_resources": 90,
+    "overall": 75
+  },
+  "light": "amarillo"
+}

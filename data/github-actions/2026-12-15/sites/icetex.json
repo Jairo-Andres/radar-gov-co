@@ -1,0 +1,442 @@
+{
+  "id": "icetex",
+  "name": "ICETEX",
+  "category": "Entidad nacional",
+  "url": "https://web.icetex.gov.co/",
+  "audited_at": "2026-12-15T10:15:28+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://web.icetex.gov.co/",
+      "final_url": "https://web.icetex.gov.co/portal",
+      "status": 200,
+      "load_ms": 3010,
+      "axe": {
+        "score": 88,
+        "violations": [
+          {
+            "rule": "link-in-text-block",
+            "impact": "serious",
+            "criteria": [
+              "1.4.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.4.1 (regla link-in-text-block)",
+            "help_en": "Links must be distinguishable without relying on color",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-in-text-block?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              ".footer-detalles.col-md-6.col-12 > p:nth-child(3) > a[target=\"_blank\"]",
+              "p:nth-child(5) > a[target=\"_blank\"]",
+              "p:nth-child(5) > a:nth-child(6)"
+            ]
+          },
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+            "help_en": "Elements must only use permitted ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".go-top"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/icetex-desktop.jpg"
+    },
+    {
+      "url": "https://web.icetex.gov.co/nosotros/bienes-inmuebles-o-donacion/un-solo-corazon-por-la-educacion",
+      "final_url": "https://web.icetex.gov.co/web/portal/nosotros/un-solo-corazon-por-la-educacion",
+      "status": 200,
+      "load_ms": 1221,
+      "axe": {
+        "score": 94,
+        "violations": [
+          {
+            "rule": "link-in-text-block",
+            "impact": "serious",
+            "criteria": [
+              "1.4.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.4.1 (regla link-in-text-block)",
+            "help_en": "Links must be distinguishable without relying on color",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-in-text-block?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              "p:nth-child(3) > a[target=\"_blank\"]",
+              "p:nth-child(5) > a[target=\"_blank\"]",
+              "p:nth-child(5) > a:nth-child(6)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://web.icetex.gov.co/nosotros",
+      "final_url": "https://web.icetex.gov.co/nosotros",
+      "status": 200,
+      "load_ms": 820,
+      "axe": {
+        "score": 94,
+        "violations": [
+          {
+            "rule": "link-in-text-block",
+            "impact": "serious",
+            "criteria": [
+              "1.4.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.4.1 (regla link-in-text-block)",
+            "help_en": "Links must be distinguishable without relying on color",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-in-text-block?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              "p:nth-child(3) > a[target=\"_blank\"]",
+              "p:nth-child(5) > a[target=\"_blank\"]",
+              "p:nth-child(5) > a:nth-child(6)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://web.icetex.gov.co/",
+      "final_url": "https://web.icetex.gov.co/portal",
+      "status": 200,
+      "load_ms": 4311,
+      "axe": {
+        "score": 82,
+        "violations": [
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+            "help_en": "Elements must only use permitted ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".go-top"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".active > .item > .titulo-item > .exenlace > .vertical-aling"
+            ]
+          },
+          {
+            "rule": "link-in-text-block",
+            "impact": "serious",
+            "criteria": [
+              "1.4.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.4.1 (regla link-in-text-block)",
+            "help_en": "Links must be distinguishable without relying on color",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-in-text-block?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".footer-detalles.col-md-6.col-12 > p:nth-child(3) > a[target=\"_blank\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://web.icetex.gov.co/o/adaptive-media/image/4651810/Preview-1000x0/Logo+ICETEX+definitivo.png?t=1790821171899",
+          "status": 404,
+          "type": "image",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/icetex-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 29,
+        "accessibility": 86,
+        "best_practices": 69,
+        "seo": 85
+      },
+      "metrics": {
+        "fcp_ms": 4901,
+        "lcp_ms": 31355,
+        "tbt_ms": 508,
+        "cls": 0.298,
+        "speed_index_ms": 17906
+      },
+      "performance_runs": [
+        29,
+        28,
+        32
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-prohibited-attr",
+            "title": "Los elementos usan atributos ARIA prohibidos"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "link-in-text-block",
+            "title": "Los enlaces se distinguen por el color."
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-aspect-ratio",
+            "title": "Muestra imágenes con una relación de aspecto incorrecta"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          },
+          {
+            "id": "canonical",
+            "title": "El documento no tiene un atributo `rel=canonical` válido"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 37,
+        "accessibility": 89,
+        "best_practices": 69,
+        "seo": 85
+      },
+      "metrics": {
+        "fcp_ms": 1708,
+        "lcp_ms": 7787,
+        "tbt_ms": 0,
+        "cls": 0.65,
+        "speed_index_ms": 10648
+      },
+      "performance_runs": [
+        36,
+        38,
+        37
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-prohibited-attr",
+            "title": "Los elementos usan atributos ARIA prohibidos"
+          },
+          {
+            "id": "link-in-text-block",
+            "title": "Los enlaces se distinguen por el color."
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-aspect-ratio",
+            "title": "Muestra imágenes con una relación de aspecto incorrecta"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          },
+          {
+            "id": "canonical",
+            "title": "El documento no tiene un atributo `rel=canonical` válido"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 3,
+    "cases": 14,
+    "criteria": [
+      "1.4.1",
+      "1.4.3",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "aria-prohibited-attr",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+        "cases": 1
+      },
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 1
+      },
+      {
+        "rule": "link-in-text-block",
+        "impact": "serious",
+        "criteria": [
+          "1.4.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.1 (regla link-in-text-block)",
+        "cases": 12
+      }
+    ]
+  },
+  "failed_resources_first_party": 1,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 88,
+    "mobile": 29,
+    "performance": 37,
+    "best_practices": 69,
+    "seo": 85,
+    "failed_resources": 90,
+    "overall": 67
+  },
+  "light": "amarillo"
+}

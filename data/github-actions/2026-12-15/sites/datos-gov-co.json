@@ -1,0 +1,675 @@
+{
+  "id": "datos-gov-co",
+  "name": "Portal de Datos Abiertos",
+  "category": "Portal del Estado",
+  "url": "https://www.datos.gov.co/",
+  "audited_at": "2026-12-15T09:43:30+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.datos.gov.co/",
+      "final_url": "https://www.datos.gov.co/",
+      "status": 200,
+      "load_ms": 1948,
+      "axe": {
+        "score": 56,
+        "violations": [
+          {
+            "rule": "aria-required-parent",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-parent)",
+            "help_en": "Certain ARIA roles must be contained by particular parents",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-parent?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".carousel__slide--visible",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(2)",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(3)"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".horizontalSlider___281Ls"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 12,
+            "examples": [
+              "a[href$=\"new\"] > .cs-tile-title > p > p",
+              "a[href$=\"new\"] > .cs-tile-description > p > p",
+              ".cs-category-tile.cs-border-top[href=\"/browse?limitTo=charts\"] > .cs-tile-title > p > p"
+            ]
+          },
+          {
+            "rule": "nested-interactive",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+            "help_en": "Interactive controls must not be nested",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".carousel__slide--visible",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(2)",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(3)"
+            ]
+          },
+          {
+            "rule": "aria-input-field-name",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-input-field-name)",
+            "help_en": "ARIA input fields must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-input-field-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".horizontalSlider___281Ls"
+            ]
+          },
+          {
+            "rule": "list",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+            "help_en": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sliderTray___-vHFQ"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "desktop",
+      "screenshot": "screenshots/datos-gov-co-desktop.jpg"
+    },
+    {
+      "url": "https://www.datos.gov.co/stories/s/rkeb-yz5f",
+      "final_url": "https://www.datos.gov.co/stories/s/rkeb-yz5f",
+      "status": 200,
+      "load_ms": 16743,
+      "axe": {
+        "score": 94,
+        "violations": [
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "li:nth-child(1) > a[href=\"#\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.datos.gov.co/stories/s/@tylertech/forge/dist/forge.css",
+          "status": 404,
+          "type": "xhr",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 9,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.datos.gov.co/en/",
+      "final_url": "https://www.datos.gov.co/en/",
+      "status": 200,
+      "load_ms": 1856,
+      "axe": {
+        "score": 56,
+        "violations": [
+          {
+            "rule": "aria-required-parent",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-parent)",
+            "help_en": "Certain ARIA roles must be contained by particular parents",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-parent?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".carousel__slide--visible",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(2)",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(3)"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".horizontalSlider___281Ls"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 13,
+            "examples": [
+              "a[href$=\"new\"] > .cs-tile-title > p > p",
+              "a[href$=\"new\"] > .cs-tile-description > p > p",
+              ".cs-category-tile.cs-border-top[href=\"/en/browse?limitTo=charts\"] > .cs-tile-title > p > p"
+            ]
+          },
+          {
+            "rule": "nested-interactive",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+            "help_en": "Interactive controls must not be nested",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".carousel__slide--visible",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(2)",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(3)"
+            ]
+          },
+          {
+            "rule": "aria-input-field-name",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-input-field-name)",
+            "help_en": "ARIA input fields must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-input-field-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".horizontalSlider___281Ls"
+            ]
+          },
+          {
+            "rule": "list",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+            "help_en": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sliderTray___-vHFQ"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 2,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.datos.gov.co/",
+      "final_url": "https://www.datos.gov.co/",
+      "status": 200,
+      "load_ms": 1854,
+      "axe": {
+        "score": 56,
+        "violations": [
+          {
+            "rule": "aria-required-parent",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-parent)",
+            "help_en": "Certain ARIA roles must be contained by particular parents",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-parent?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".carousel__slide--visible",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(2)",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(3)"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".horizontalSlider___281Ls"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 12,
+            "examples": [
+              "a[href$=\"new\"] > .cs-tile-title > p > p",
+              "a[href$=\"new\"] > .cs-tile-description > p > p",
+              ".cs-category-tile.cs-border-top[href=\"/browse?limitTo=charts\"] > .cs-tile-title > p > p"
+            ]
+          },
+          {
+            "rule": "nested-interactive",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+            "help_en": "Interactive controls must not be nested",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".carousel__slide--visible",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(2)",
+              ".carousel__slide--hidden.slide___3-Nqo.slideHorizontal___1NzNV:nth-child(3)"
+            ]
+          },
+          {
+            "rule": "aria-input-field-name",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-input-field-name)",
+            "help_en": "ARIA input fields must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-input-field-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".horizontalSlider___281Ls"
+            ]
+          },
+          {
+            "rule": "list",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+            "help_en": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sliderTray___-vHFQ"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "mobile",
+      "screenshot": "screenshots/datos-gov-co-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 8,
+        "accessibility": 79,
+        "best_practices": 100,
+        "seo": 83
+      },
+      "metrics": {
+        "fcp_ms": 73625,
+        "lcp_ms": 101234,
+        "tbt_ms": 1002,
+        "cls": 2.122,
+        "speed_index_ms": 73625
+      },
+      "performance_runs": [
+        8,
+        8,
+        10
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-required-children",
+            "title": "A los elementos con un `[role]` ARIA que requieren que los elementos secundarios contengan un `[role]` específico les faltan algunos o todos los elementos secundarios necesarios."
+          },
+          {
+            "id": "aria-required-parent",
+            "title": "Los atributos `[role]` no están incluidos dentro de los elementos principales obligatorios"
+          },
+          {
+            "id": "aria-input-field-name",
+            "title": "Los campos de entrada de ARIA no tienen nombres accesibles"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "list",
+            "title": "Las listas no contienen únicamente elementos `<li>` y elementos que admiten secuencias de comandos (`<script>` y `<template>`)."
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          }
+        ],
+        "best_practices": [],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 26,
+        "accessibility": 80,
+        "best_practices": 100,
+        "seo": 83
+      },
+      "metrics": {
+        "fcp_ms": 12295,
+        "lcp_ms": 17355,
+        "tbt_ms": 170,
+        "cls": 1.033,
+        "speed_index_ms": 12295
+      },
+      "performance_runs": [
+        33,
+        22,
+        26
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-required-children",
+            "title": "A los elementos con un `[role]` ARIA que requieren que los elementos secundarios contengan un `[role]` específico les faltan algunos o todos los elementos secundarios necesarios."
+          },
+          {
+            "id": "aria-required-parent",
+            "title": "Los atributos `[role]` no están incluidos dentro de los elementos principales obligatorios"
+          },
+          {
+            "id": "aria-input-field-name",
+            "title": "Los campos de entrada de ARIA no tienen nombres accesibles"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "list",
+            "title": "Las listas no contienen únicamente elementos `<li>` y elementos que admiten secuencias de comandos (`<script>` y `<template>`)."
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          }
+        ],
+        "best_practices": [],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 7,
+    "cases": 44,
+    "criteria": [
+      "1.3.1",
+      "1.4.3",
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "aria-required-children",
+        "impact": "critical",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+        "cases": 2
+      },
+      {
+        "rule": "aria-required-parent",
+        "impact": "critical",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-parent)",
+        "cases": 6
+      },
+      {
+        "rule": "aria-input-field-name",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-input-field-name)",
+        "cases": 2
+      },
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 25
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 1
+      },
+      {
+        "rule": "list",
+        "impact": "serious",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla list)",
+        "cases": 2
+      },
+      {
+        "rule": "nested-interactive",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+        "cases": 6
+      }
+    ]
+  },
+  "failed_resources_first_party": 1,
+  "third_party_failures": 13,
+  "scores": {
+    "accessibility": 72,
+    "mobile": 8,
+    "performance": 26,
+    "best_practices": 100,
+    "seo": 83,
+    "failed_resources": 90,
+    "overall": 58
+  },
+  "light": "amarillo"
+}

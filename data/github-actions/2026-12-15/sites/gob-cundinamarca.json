@@ -1,0 +1,18 @@
+{
+  "id": "gob-cundinamarca",
+  "name": "Gobernación de Cundinamarca",
+  "category": "Gobernación",
+  "url": "https://www.cundinamarca.gov.co/",
+  "audited_at": "2026-12-15T11:05:04+00:00",
+  "status": "omitido_robots",
+  "pages": [],
+  "mobile": null,
+  "lighthouse": {
+    "mobile": null,
+    "desktop": null
+  },
+  "errors": [
+    "no se pudo leer robots.txt; se omite por prudencia"
+  ],
+  "robots": "robots.txt no disponible (403)"
+}

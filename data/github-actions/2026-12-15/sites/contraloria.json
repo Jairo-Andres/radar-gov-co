@@ -1,0 +1,763 @@
+{
+  "id": "contraloria",
+  "name": "Contraloría General de la República",
+  "category": "Órgano de control",
+  "url": "https://www.contraloria.gov.co/",
+  "audited_at": "2026-12-15T09:31:02+00:00",
+  "status": "parcial",
+  "pages": [
+    {
+      "url": "https://www.contraloria.gov.co/",
+      "final_url": "https://www.contraloria.gov.co/",
+      "status": 200,
+      "load_ms": 2177,
+      "axe": {
+        "score": 82,
+        "violations": [
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 23,
+            "examples": [
+              "#fragment-1bb7fa10-4cfb-edb3-a8d8-d7f865fb5f1b > .component-image.overflow-hidden > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+              "#fragment-68a5bb58-80a7-ac8a-b204-5104bc35120b > .component-image.overflow-hidden > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+              "#cvpr-slide-1 > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              "#fragment-557313eb-cb9a-25fe-8381-57fb32c499dd > .component-heading.mb-0[data-lfr-editable-id=\"element-text\"]",
+              "#fragment-25d1f091-5466-fcf3-4d7e-b8aef81c27b6 > .component-heading.mb-0[data-lfr-editable-id=\"element-text\"]",
+              "#fragment-becb732d-e2e6-4996-2a1f-0654d9d3813e > .component-heading.mb-0[data-lfr-editable-id=\"element-text\"]"
+            ]
+          },
+          {
+            "rule": "frame-title",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla frame-title)",
+            "help_en": "Frames must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/frame-title?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "iframe[height=\"600\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.contraloria.gov.co/combo?browserId=other&minifierType=css&themeId=portalcgrtheme_WAR_portalcgrtheme&languageId=es_ES&com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_jyfu:%2Fo%2Fasset-publisher-web%2Fcss%2Fmain.css&t=1797127444000",
+          "status": 500,
+          "type": "stylesheet",
+          "first_party": true,
+          "kind": "http"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/9519470/Slide+Obras+inconclusas.png/1bf9b64e-d281-3f83-100f-6b5ab03139f8?version=1.0&t=1781616237242",
+          "status": 404,
+          "type": "image",
+          "first_party": true,
+          "kind": "http"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/B_Toda+Multimedia.png/b0e0ab89-08b4-2204-9013-38e45e2724d3?version=1.0&t=1782492080489",
+          "status": 404,
+          "type": "image",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 2,
+      "viewport": "desktop",
+      "screenshot": "screenshots/contraloria-desktop.jpg"
+    },
+    {
+      "url": "https://www.contraloria.gov.co/en/home",
+      "final_url": "https://www.contraloria.gov.co/en/home",
+      "status": 404,
+      "load_ms": 599,
+      "axe": {
+        "score": 94,
+        "violations": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "code"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.contraloria.gov.co/combo?browserId=other&minifierType=css&themeId=portalcgrtheme_WAR_portalcgrtheme&languageId=es_ES&com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_jyfu:%2Fo%2Fasset-publisher-web%2Fcss%2Fmain.css&com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet_INSTANCE_templateSearch:%2Fo%2Fportal-search-web%2Fcss%2Fmain.css&com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet:%2Fo%2Fproduct-navigation-product-menu-web%2Fcss%2Fmain.css&com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet:%2Fo%2Fproduct-navigation-user-personal-bar-web%2Fcss%2Fmain.css&com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet:%2Fo%2Fsite-navigation-menu-web%2Fcss%2Fmain.css&t=1797127444000",
+          "status": 500,
+          "type": "stylesheet",
+          "first_party": true,
+          "kind": "http"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/en/home",
+          "status": 404,
+          "type": "document",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 1,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.contraloria.gov.co/web/guest/la-entidad",
+      "final_url": "https://www.contraloria.gov.co/web/guest/la-entidad",
+      "status": 200,
+      "load_ms": 839,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.contraloria.gov.co/combo?browserId=other&minifierType=css&themeId=portalcgrtheme_WAR_portalcgrtheme&languageId=es_ES&com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_uxzu:%2Fo%2Fasset-publisher-web%2Fcss%2Fmain.css&t=1797127444000",
+          "status": 500,
+          "type": "stylesheet",
+          "first_party": true,
+          "kind": "http"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/10462140/B_Contraloria_Entidad.png/74b08644-e9c5-0ca9-110d-9bd5d1b89260?version=1.0&t=1779300966709",
+          "status": 404,
+          "type": "image",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 1,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.contraloria.gov.co/",
+      "final_url": "https://www.contraloria.gov.co/",
+      "status": 200,
+      "load_ms": 2026,
+      "axe": {
+        "score": 82,
+        "violations": [
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 24,
+            "examples": [
+              "#fragment-7948b9c9-38af-1625-76ee-2a0a20f2bbee > .component-image.overflow-hidden > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+              "#fragment-0d0a9f43-6b57-5067-8fb4-e3c0d83056c0 > .component-image.overflow-hidden > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+              "#cvpr-slide-1 > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              "#fragment-db545f11-e4c3-75b4-722d-75d5211414b0 > .component-heading.mb-0[data-lfr-editable-id=\"element-text\"]",
+              "#fragment-4399dc22-5171-e5a9-da5b-cad2d2c7cf4d > .component-heading.mb-0[data-lfr-editable-id=\"element-text\"]",
+              "#fragment-7afd704d-2843-7412-7fad-4f4bd51446df > .component-heading.mb-0[data-lfr-editable-id=\"element-text\"]"
+            ]
+          },
+          {
+            "rule": "frame-title",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla frame-title)",
+            "help_en": "Frames must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/frame-title?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "iframe[height=\"600\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.contraloria.gov.co/combo?browserId=other&minifierType=css&themeId=portalcgrtheme_WAR_portalcgrtheme&languageId=es_ES&com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_jyfu:%2Fo%2Fasset-publisher-web%2Fcss%2Fmain.css&t=1797127146000",
+          "status": 500,
+          "type": "stylesheet",
+          "first_party": true,
+          "kind": "http"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/frontend-js-web/css/notification.css",
+          "status": 500,
+          "type": "stylesheet",
+          "first_party": true,
+          "kind": "http"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/9519470/Slide+Obras+inconclusas.png/1bf9b64e-d281-3f83-100f-6b5ab03139f8?version=1.0&t=1781616237242",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://cgr-visitors-counter.contraloria.gov.co/api/visitor-counter",
+          "status": null,
+          "type": "fetch",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/adaptive-media/image/7441835/Preview-1000x0/Control+fiscal+CGR+2025.jpg?t=1737405844221",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/adaptive-media/image/7441560/Preview-1000x0/Observatorio+OCFA.jpg?t=1737404793666",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/B_Toda+Multimedia.png/b0e0ab89-08b4-2204-9013-38e45e2724d3?version=1.0&t=1782492080489",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/d/guest/banner-web-peque-remates-2026-cgr-jpg-",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/adaptive-media/image/9519505/Preview-1000x0/S_EstudiosSectoriales.png?t=1757419403216",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Plan+Estrategico.jpg/33106062-a652-91e5-6b77-fc91828a3287?version=1.0&t=1687448869442",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Plan+Accion.jpeg/50da865a-5b99-1839-e576-33d954a0cfa4?version=1.0&t=1687814718278",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Control+interno.jpg/cf19d1f0-760b-0c7c-c0df-a7d3f77ec5ed?version=1.0&t=1687448866020",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Informes+de+gestion.jpg/298f139f-d781-7827-5f7e-6934b1218d03?version=1.0&t=1687448868369",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Boletines+FOME.jpg/2c93c515-131f-fe03-6399-db83c5f34938?version=1.0&t=1687448864325",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Publicaciones.jpg/7512cdce-75fc-3961-66b4-ce9b65326d17?version=1.0&t=1687448869921",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/boton_PTEP.png/cdf64440-6a8b-89a3-9237-464d2ba449ff?version=1.0&t=1773790363553",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Informe+INTOSAI.jpg/ae137b7d-62b7-a0bd-fa97-1be3b8239b5d?t=1687448867533",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Guia+SINACOF.jpg/9cd18669-91f6-49e3-1e64-0758a519ffcc?version=1.0&t=1687448867003",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Contraloria+nin%CC%83os.jpg/5e1280f8-363b-2a53-044b-aeb4fbe51bf5?version=1.0&t=1687448865434",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Clic+online.jpg/7e041fae-7b41-38e1-3eb4-44295514f124?version=1.0&t=1687448864887",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/Icono+azul+Correo+funcionarios.jpg/d7ded4b4-e7b5-26c6-8892-4e7f048ba8be?version=1.0&t=1687448866503",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4229829/CAMBIO+Icono+Youtube.png/f3d52208-af6d-0de2-d8c1-a2954f16b902?version=1.0&t=1681309928631",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4229829/CAMBIO+Icono+Instagram.png/762c0ddc-ee9b-eaa8-372a-180e3c1fd28e?version=1.0&t=1681309926849",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/icono+X+twitter.png/6651c1cf-d982-8159-4fa4-c4c433fc9063?version=2.0&t=1701111079664",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4229829/CAMBIO+Icono+Facebook.png/28eac8a4-2293-8d2c-6586-30da6f0a1dbc?version=1.0&t=1681309926382",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4229829/CAMBIO+Icono+linkedin.png/b0eb74c8-a69f-7fa0-05ff-8ed2b4c2ffcb?version=1.0&t=1681309927379",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4846994/icono+tik+tok.png/b6b57ffe-ae22-b715-1787-7bb80376b136?version=2.0&t=1701111061832",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/portal-cgr-theme/images/portal/procuraduria_logo.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/portal-cgr-theme/images/portal/fiscalia_logo.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/portal-cgr-theme/images/portal/AGR-LogoVertical15-grises-02.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/portal-cgr-theme/images/portal/defensoria_logo.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/portal-cgr-theme/images/portal/contaduria_logo.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/portal-cgr-theme/images/portal/colombia_compra_logo.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/portal-cgr-theme/images/portal/gobierno_en_linea_logo.png",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4046158/facebook.svg/b68f974c-dbe9-c7fb-08fe-1e90e73f26e6?t=1671207879992",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4046158/instagram.svg/380e9616-ba83-174c-4c91-cf841f4c3985?t=1671207880406",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4046158/linkedin.svg/e102b5cf-feaf-17ac-c63f-e2e1b99c0175?t=1671207880793",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/d/guest/x-icon",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4046158/youtube.svg/6026bcbe-06fd-0466-da9e-371394066700?t=1671207881624",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/d/guest/tiktok-icon",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/documents/20125/4046158/Logotipo_ContraloriaCFP_white.png/7cb63ecc-0ac7-3d26-5609-06c76c3fa928?t=1726015893436",
+          "status": null,
+          "type": "image",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/portal-cgr-theme/images/lexicon/icons.svg",
+          "status": null,
+          "type": "other",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/cgr-theme/images/clay/icons.svg",
+          "status": null,
+          "type": "other",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/o/portal-cgr-theme/images/clay/icons.svg",
+          "status": null,
+          "type": "other",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/combo/?browserId=other&minifierType=&languageId=es_ES&t=1772153717675&/o/frontend-js-aui-web/aui/yui-throttle/yui-throttle-min.js&/o/frontend-js-aui-web/aui/classnamemanager/classnamemanager-min.js&/o/frontend-js-aui-web/aui/aui-classnamemanager/aui-classnamemanager-min.js&/o/frontend-js-aui-web/aui/aui-debounce/aui-debounce-min.js&/o/frontend-js-aui-web/aui/array-extras/array-extras-min.js&/o/frontend-js-aui-web/aui/event-base/event-base-min.js&/o/frontend-js-aui-web/aui/dom-core/dom-core-min.js&/o/frontend-js-aui-web/aui/dom-base/dom-base-min.js&/o/frontend-js-aui-web/aui/selector-native/selector-native-min.js&/o/frontend-js-aui-web/aui/selector/selector-min.js&/o/frontend-js-aui-web/aui/node-core/node-core-min.js&/o/frontend-js-aui-web/aui/dom-style/dom-style-min.js&/o/frontend-js-aui-web/aui/node-base/node-base-min.js&/o/frontend-js-aui-web/aui/event-delegate/event-delegate-min.js&/o/frontend-js-aui-web/aui/node-event-delegate/node-event-delegate-min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        },
+        {
+          "url": "https://www.contraloria.gov.co/combo/?browserId=other&minifierType=&languageId=es_ES&t=1772153717675&/o/frontend-js-aui-web/aui/pluginhost-base/pluginhost-base-min.js&/o/frontend-js-aui-web/aui/pluginhost-config/pluginhost-config-min.js&/o/frontend-js-aui-web/aui/node-pluginhost/node-pluginhost-min.js&/o/frontend-js-aui-web/aui/dom-screen/dom-screen-min.js&/o/frontend-js-aui-web/aui/node-screen/node-screen-min.js&/o/frontend-js-aui-web/aui/node-style/node-style-min.js&/o/frontend-js-aui-web/aui/aui-node-base/aui-node-base-min.js&/o/frontend-js-aui-web/aui/aui-timer/aui-timer-min.js&/o/frontend-js-aui-web/aui/event-touch/event-touch-min.js&/o/frontend-js-aui-web/aui/event-synthetic/event-synthetic-min.js&/o/frontend-js-aui-web/aui/event-move/event-move-min.js",
+          "status": null,
+          "type": "script",
+          "error": "net::ERR_CONNECTION_CLOSED",
+          "first_party": true,
+          "kind": "network"
+        }
+      ],
+      "third_party_failures": 2,
+      "viewport": "mobile",
+      "screenshot": "screenshots/contraloria-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": null,
+    "desktop": {
+      "runs": 1,
+      "categories": {
+        "performance": 54,
+        "accessibility": 87,
+        "best_practices": 73,
+        "seo": 85
+      },
+      "metrics": {
+        "fcp_ms": 2361,
+        "lcp_ms": 3797,
+        "tbt_ms": 0,
+        "cls": 0.175,
+        "speed_index_ms": 6126
+      },
+      "performance_runs": [
+        54
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "frame-title",
+            "title": "Los elementos `<frame>` o `<iframe>` no tienen título"
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          },
+          {
+            "id": "tabindex",
+            "title": "Algunos elementos tienen un valor de `[tabindex]` superior a 0"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          },
+          {
+            "id": "robots-txt",
+            "title": "robots.txt no es válido"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [
+    "Lighthouse (mobile): 3 de 3 corridas no pudieron analizar la página",
+    "Lighthouse (desktop): 2 de 3 corridas no pudieron analizar la página"
+  ],
+  "robots": "ok",
+  "failed_resources_unverified": 42,
+  "wcag": {
+    "rules_count": 3,
+    "cases": 32,
+    "criteria": [
+      "1.4.3",
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 7
+      },
+      {
+        "rule": "frame-title",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla frame-title)",
+        "cases": 1
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 24
+      }
+    ]
+  },
+  "failed_resources_first_party": 9,
+  "third_party_failures": 6,
+  "scores": {
+    "accessibility": 88,
+    "mobile": null,
+    "performance": 54,
+    "best_practices": 73,
+    "seo": 85,
+    "failed_resources": 10,
+    "overall": 70
+  },
+  "light": "amarillo"
+}
