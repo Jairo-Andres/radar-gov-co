@@ -1,0 +1,397 @@
+{
+  "id": "gov-co",
+  "name": "Portal Único del Estado (GOV.CO)",
+  "category": "Portal del Estado",
+  "url": "https://www.gov.co/",
+  "audited_at": "2026-12-21T20:10:24+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.gov.co/",
+      "final_url": "https://www.gov.co/#_=_",
+      "status": 200,
+      "load_ms": 2680,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/gov-co-desktop.jpg"
+    },
+    {
+      "url": "https://www.gov.co/home",
+      "final_url": "https://www.gov.co/home",
+      "status": 200,
+      "load_ms": 2064,
+      "axe": {
+        "score": 88,
+        "violations": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 10,
+            "examples": [
+              "#btnIngresarUbicacion > span",
+              "span > span",
+              ".nav-link.list[href$=\"gov.co/\"] > .mt-3.size-li-text"
+            ]
+          },
+          {
+            "rule": "listitem",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla listitem)",
+            "help_en": "<li> elements must be contained in a <ul> or <ol>",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/listitem?application=axeAPI",
+            "elements": 7,
+            "examples": [
+              ".nav-item",
+              ".d-lg-flex > .list-group-item.ancho-desktop-lg.p-1",
+              "#https\\:www\\.gov\\.cobiblioteca"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://cdn.www.gov.co/assets/css/font.min.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_BLOCKED_BY_ORB",
+          "first_party": true,
+          "kind": "network"
+        }
+      ],
+      "third_party_failures": 2,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.gov.co/biblioteca/",
+      "final_url": "https://www.gov.co/biblioteca",
+      "status": 200,
+      "load_ms": 540,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".btn-buscador"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 8,
+            "examples": [
+              "#btnIngresarUbicacion > span",
+              "span > span",
+              ".nav-link.list[href$=\"gov.co/\"] > .mt-3.size-li-text"
+            ]
+          },
+          {
+            "rule": "listitem",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla listitem)",
+            "help_en": "<li> elements must be contained in a <ul> or <ol>",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/listitem?application=axeAPI",
+            "elements": 7,
+            "examples": [
+              ".nav-item",
+              ".d-lg-flex > .list-group-item.ancho-desktop-lg.p-1",
+              "#https\\:www\\.gov\\.cobiblioteca"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://cdn.www.gov.co/assets/css/font.min.css",
+          "status": null,
+          "type": "stylesheet",
+          "error": "net::ERR_BLOCKED_BY_ORB",
+          "first_party": true,
+          "kind": "network"
+        }
+      ],
+      "third_party_failures": 2,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.gov.co/",
+      "final_url": "https://www.gov.co/#_=_",
+      "status": 200,
+      "load_ms": 2698,
+      "axe": {
+        "score": 94,
+        "violations": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".credito-claro"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/gov-co-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 80,
+        "accessibility": 96,
+        "best_practices": 96,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 2755,
+        "lcp_ms": 3958,
+        "tbt_ms": 0,
+        "cls": 0,
+        "speed_index_ms": 4461
+      },
+      "performance_runs": [
+        81,
+        80,
+        79
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "interactive",
+            "title": "Tiempo necesario para interactuar"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 91,
+        "accessibility": 100,
+        "best_practices": 96,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 1032,
+        "lcp_ms": 1227,
+        "tbt_ms": 0,
+        "cls": 0,
+        "speed_index_ms": 2168
+      },
+      "performance_runs": [
+        91,
+        91,
+        95
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minifica los archivos CSS"
+          }
+        ],
+        "accessibility": [],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 1,
+  "wcag": {
+    "rules_count": 3,
+    "cases": 34,
+    "criteria": [
+      "1.3.1",
+      "1.4.3",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "button-name",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+        "cases": 1
+      },
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 19
+      },
+      {
+        "rule": "listitem",
+        "impact": "serious",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla listitem)",
+        "cases": 14
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 4,
+  "scores": {
+    "accessibility": 94,
+    "mobile": 80,
+    "performance": 91,
+    "best_practices": 96,
+    "seo": 92,
+    "failed_resources": 100,
+    "overall": 91
+  },
+  "light": "verde"
+}

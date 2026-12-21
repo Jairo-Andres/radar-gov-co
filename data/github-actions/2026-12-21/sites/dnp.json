@@ -1,0 +1,341 @@
+{
+  "id": "dnp",
+  "name": "Departamento Nacional de Planeación",
+  "category": "Entidad nacional",
+  "url": "https://www.dnp.gov.co/",
+  "audited_at": "2026-12-21T20:58:43+00:00",
+  "status": "parcial",
+  "pages": [
+    {
+      "url": "https://www.dnp.gov.co/",
+      "final_url": "https://www.dnp.gov.co/",
+      "status": 200,
+      "load_ms": 4210,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "desktop",
+      "screenshot": "screenshots/dnp-desktop.jpg"
+    },
+    {
+      "url": "https://www.dnp.gov.co/Paginas/Politica-de-seguridad.aspx",
+      "final_url": "https://www.dnp.gov.co/Paginas/Politica-de-seguridad.aspx",
+      "status": 200,
+      "load_ms": 1109,
+      "axe": {
+        "score": 88,
+        "violations": [
+          {
+            "rule": "nested-interactive",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+            "help_en": "Interactive controls must not be nested",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              "#DNPDropdown2411",
+              "#DNPDropdown2412",
+              "#DNPDropdown2413"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "ul:nth-child(12) > li:nth-child(4) > a:nth-child(2)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.dnp.gov.co/politica-de-seguridad",
+      "final_url": "https://www.dnp.gov.co/politica-de-seguridad",
+      "status": 200,
+      "load_ms": 1331,
+      "axe": {
+        "score": 88,
+        "violations": [
+          {
+            "rule": "nested-interactive",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+            "help_en": "Interactive controls must not be nested",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              "#DNPDropdown3101",
+              "#DNPDropdown3102",
+              "#DNPDropdown3103"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "ul:nth-child(12) > li:nth-child(4) > a:nth-child(2)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.dnp.gov.co/",
+      "final_url": "https://www.dnp.gov.co/",
+      "status": 200,
+      "load_ms": 4488,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "mobile",
+      "screenshot": "screenshots/dnp-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 2,
+      "categories": {
+        "performance": 30,
+        "accessibility": 97,
+        "best_practices": 73,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 14886,
+        "lcp_ms": 37362,
+        "tbt_ms": 1148,
+        "cls": 0.085,
+        "speed_index_ms": 15340
+      },
+      "performance_runs": [
+        32,
+        28
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          },
+          {
+            "id": "valid-source-maps",
+            "title": "No hay mapas de origen para JavaScript propio de gran tamaño"
+          }
+        ],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 49,
+        "accessibility": 97,
+        "best_practices": 73,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 3588,
+        "lcp_ms": 7960,
+        "tbt_ms": 165,
+        "cls": 0.113,
+        "speed_index_ms": 4342
+      },
+      "performance_runs": [
+        49,
+        48,
+        52
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          },
+          {
+            "id": "valid-source-maps",
+            "title": "No hay mapas de origen para JavaScript propio de gran tamaño"
+          }
+        ],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [
+    "Lighthouse (mobile): 1 de 3 corridas no pudieron analizar la página"
+  ],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 2,
+    "cases": 8,
+    "criteria": [
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 2
+      },
+      {
+        "rule": "nested-interactive",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla nested-interactive)",
+        "cases": 6
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 4,
+  "scores": {
+    "accessibility": 96,
+    "mobile": 30,
+    "performance": 49,
+    "best_practices": 73,
+    "seo": 100,
+    "failed_resources": 100,
+    "overall": 74
+  },
+  "light": "amarillo"
+}

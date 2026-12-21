@@ -1,0 +1,183 @@
+{
+  "id": "alcaldia-barranquilla",
+  "name": "Alcaldía de Barranquilla",
+  "category": "Alcaldía",
+  "url": "https://www.barranquilla.gov.co/",
+  "audited_at": "2026-12-21T21:27:28+00:00",
+  "status": "parcial",
+  "pages": [
+    {
+      "url": "https://www.barranquilla.gov.co/",
+      "final_url": "https://barranquilla.gov.co/",
+      "status": 403,
+      "load_ms": 394,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.barranquilla.gov.co/",
+          "status": 403,
+          "type": "document",
+          "first_party": true,
+          "kind": "blocked"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/alcaldia-barranquilla-desktop.jpg"
+    },
+    {
+      "url": "https://www.barranquilla.gov.co/",
+      "final_url": "https://barranquilla.gov.co/",
+      "status": 403,
+      "load_ms": 590,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.barranquilla.gov.co/",
+          "status": 403,
+          "type": "document",
+          "first_party": true,
+          "kind": "blocked"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/alcaldia-barranquilla-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 1,
+      "categories": {
+        "performance": 55,
+        "accessibility": 92,
+        "best_practices": 73,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 11273,
+        "lcp_ms": 17332,
+        "tbt_ms": 32,
+        "cls": 0,
+        "speed_index_ms": 11733
+      },
+      "performance_runs": [
+        55
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "listitem",
+            "title": "Los elementos de lista (`<li>`) no están incluidos dentro de elementos superiores `<ul>`, `<ol>` o `<menu>`."
+          },
+          {
+            "id": "heading-order",
+            "title": "Los elementos de encabezado no aparecen en orden secuencial descendente"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "deprecations",
+            "title": "Usa API obsoletas"
+          },
+          {
+            "id": "image-size-responsive",
+            "title": "Muestra imágenes con una resolución baja"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "link-text",
+            "title": "Los enlaces no tienen texto descriptivo"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": null
+  },
+  "errors": [
+    "Lighthouse (mobile): 2 de 3 corridas no pudieron analizar la página",
+    "Lighthouse (desktop): 3 de 3 corridas no pudieron analizar la página"
+  ],
+  "robots": "ok",
+  "failed_resources_unverified": 1,
+  "wcag": {
+    "rules_count": 0,
+    "cases": 0,
+    "criteria": [],
+    "rules": []
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 96,
+    "mobile": 55,
+    "performance": null,
+    "best_practices": 73,
+    "seo": 92,
+    "failed_resources": 100,
+    "overall": 84
+  },
+  "light": "verde"
+}

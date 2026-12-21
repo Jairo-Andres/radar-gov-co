@@ -1,0 +1,373 @@
+{
+  "id": "funcionpublica",
+  "name": "Función Pública",
+  "category": "Entidad nacional",
+  "url": "https://www.funcionpublica.gov.co/",
+  "audited_at": "2026-12-21T21:46:21+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.funcionpublica.gov.co/",
+      "final_url": "https://www.funcionpublica.gov.co/",
+      "status": 200,
+      "load_ms": 9904,
+      "axe": {
+        "score": 88,
+        "violations": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".label-drop"
+            ]
+          },
+          {
+            "rule": "frame-title",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla frame-title)",
+            "help_en": "Frames must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/frame-title?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#_com_liferay_iframe_web_portlet_IFramePortlet_INSTANCE_pxrr_iframe"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "desktop",
+      "screenshot": "screenshots/funcionpublica-desktop.jpg"
+    },
+    {
+      "url": "https://www.funcionpublica.gov.co/web/intranet/inicio",
+      "final_url": "https://www.funcionpublica.gov.co/web/intranet/mop?p_p_state=maximized&p_p_mode=view&refererPlid=2648&_com_liferay_login_web_portlet_LoginPortlet_mvcRenderCommandName=%2Flogin%2Flogin&saveLastPath=false&p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&_com_liferay_login_web_portlet_LoginPortlet_redirect=%2Fweb%2Fintranet%2Finicio",
+      "status": 200,
+      "load_ms": 3333,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.funcionpublica.gov.co/rss",
+      "final_url": "https://www.funcionpublica.gov.co/rss",
+      "status": 200,
+      "load_ms": 3452,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.funcionpublica.gov.co/",
+      "final_url": "https://www.funcionpublica.gov.co/",
+      "status": 200,
+      "load_ms": 8925,
+      "axe": {
+        "score": 88,
+        "violations": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".label-drop"
+            ]
+          },
+          {
+            "rule": "frame-title",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla frame-title)",
+            "help_en": "Frames must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/frame-title?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#_com_liferay_iframe_web_portlet_IFramePortlet_INSTANCE_pxrr_iframe"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "mobile",
+      "screenshot": "screenshots/funcionpublica-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": true,
+    "scroll_width": 442,
+    "viewport_width": 442,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      442,
+      442
+    ],
+    "evidence": {
+      "offenders": [
+        {
+          "selector": "span",
+          "right_px": 524,
+          "width_px": 90
+        },
+        {
+          "selector": "span",
+          "right_px": 505,
+          "width_px": 74
+        },
+        {
+          "selector": "span",
+          "right_px": 495,
+          "width_px": 61
+        },
+        {
+          "selector": "span",
+          "right_px": 494,
+          "width_px": 61
+        },
+        {
+          "selector": "span",
+          "right_px": 480,
+          "width_px": 48
+        }
+      ],
+      "screenshot": "screenshots/funcionpublica-mobile-overflow.jpg"
+    },
+    "overflow_px": 52
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 39,
+        "accessibility": 93,
+        "best_practices": 73,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 5157,
+        "lcp_ms": 8067,
+        "tbt_ms": 185,
+        "cls": 0.235,
+        "speed_index_ms": 38573
+      },
+      "performance_runs": [
+        39,
+        43,
+        39
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "frame-title",
+            "title": "Los elementos `<frame>` o `<iframe>` no tienen título"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 72,
+        "accessibility": 94,
+        "best_practices": 73,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 1744,
+        "lcp_ms": 2062,
+        "tbt_ms": 22,
+        "cls": 0.102,
+        "speed_index_ms": 11240
+      },
+      "performance_runs": [
+        70,
+        72,
+        72
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "frame-title",
+            "title": "Los elementos `<frame>` o `<iframe>` no tienen título"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 2,
+    "cases": 2,
+    "criteria": [
+      "1.4.3",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 1
+      },
+      {
+        "rule": "frame-title",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla frame-title)",
+        "cases": 1
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 2,
+  "scores": {
+    "accessibility": 94,
+    "mobile": 13,
+    "performance": 72,
+    "best_practices": 73,
+    "seo": 92,
+    "failed_resources": 100,
+    "overall": 73
+  },
+  "light": "amarillo"
+}

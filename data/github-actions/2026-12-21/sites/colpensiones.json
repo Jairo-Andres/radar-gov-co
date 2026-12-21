@@ -1,0 +1,136 @@
+{
+  "id": "colpensiones",
+  "name": "Colpensiones",
+  "category": "Entidad nacional",
+  "url": "https://www.colpensiones.gov.co/",
+  "audited_at": "2026-12-21T21:57:55+00:00",
+  "status": "sin_respuesta",
+  "pages": [],
+  "mobile": null,
+  "lighthouse": {
+    "mobile": {
+      "runs": 1,
+      "categories": {
+        "performance": 59,
+        "accessibility": 75,
+        "best_practices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 6778,
+        "lcp_ms": 8758,
+        "tbt_ms": 0,
+        "cls": 0.0,
+        "speed_index_ms": 6778
+      },
+      "performance_runs": [
+        59
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "interactive",
+            "title": "Tiempo necesario para interactuar"
+          },
+          {
+            "id": "unminified-css",
+            "title": "Minifica los archivos CSS"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-required-children",
+            "title": "A los elementos con un `[role]` ARIA que requieren que los elementos secundarios contengan un `[role]` específico les faltan algunos o todos los elementos secundarios necesarios."
+          },
+          {
+            "id": "button-name",
+            "title": "Los botones no tienen nombres accesibles"
+          },
+          {
+            "id": "meta-viewport",
+            "title": "El atributo `[user-scalable=\"no\"]` se usa en el elemento `<meta name=\"viewport\">` o el valor del atributo `[maximum-scale]` es inferior a 5."
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          },
+          {
+            "id": "heading-order",
+            "title": "Los elementos de encabezado no aparecen en orden secuencial descendente"
+          },
+          {
+            "id": "skip-link",
+            "title": "Los enlaces de salto no son enfocables."
+          },
+          {
+            "id": "landmark-one-main",
+            "title": "El documento no tiene un punto de referencia principal."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": null
+  },
+  "errors": [
+    "inicio (escritorio): la página no terminó de cargar a tiempo",
+    "inicio (móvil): la página no terminó de cargar a tiempo",
+    "Lighthouse (mobile): 2 de 3 corridas no pudieron analizar la página",
+    "Lighthouse (desktop): 3 de 3 corridas no pudieron analizar la página"
+  ],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 0,
+    "cases": 0,
+    "criteria": [],
+    "rules": []
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 75,
+    "mobile": 59,
+    "performance": null,
+    "best_practices": 96,
+    "seo": 100,
+    "failed_resources": null,
+    "overall": 77
+  },
+  "light": "amarillo"
+}

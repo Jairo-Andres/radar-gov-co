@@ -1,0 +1,574 @@
+{
+  "id": "camara",
+  "name": "Cámara de Representantes",
+  "category": "Entidad nacional",
+  "url": "https://www.camara.gov.co/",
+  "audited_at": "2026-12-21T22:04:24+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.camara.gov.co/",
+      "final_url": "https://www.camara.gov.co/",
+      "status": 200,
+      "load_ms": 19835,
+      "axe": {
+        "score": 68,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#elementor-popup-modal-111113"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".elementor-loop-container"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 16,
+            "examples": [
+              ".elementor-element-29eb55e.elementor-hidden-mobile[data-id=\"29eb55e\"] > .elementor-element-3519d63[data-eael-wrapper-link=\"eael-wrapper-link-3519d63\"][data-id=\"3519d63\"] > .eael-wrapper-link-3519d63.-",
+              ".eael-wrapper-link-37a3cda",
+              ".eael-wrapper-link-133c701"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".elementor-sticky--active > .elementor-element-331a0b4.elementor-widget-maxmegamenu[data-id=\"331a0b4\"] > .elementor-widget-container > .mega-menu-wrap > .mega-menu.max-mega-menu.mega-menu-horizontal >",
+              "strong:nth-child(2) > a",
+              ".elementor-element-f68a5f5 > .elementor-widget-container > .elementor-button-wrapper > .elementor-button.elementor-button-link.elementor-size-sm > .elementor-button-content-wrapper > .elementor-button"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "desktop",
+      "screenshot": "screenshots/camara-desktop.jpg"
+    },
+    {
+      "url": "https://www.camara.gov.co/politicas-de-seguridad-de-la-informacion-y-proteccion-de-datos-personales/",
+      "final_url": "https://www.camara.gov.co/politicas-de-seguridad-de-la-informacion-y-proteccion-de-datos-personales/",
+      "status": 200,
+      "load_ms": 1881,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#elementor-popup-modal-111113"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 14,
+            "examples": [
+              ".ast-breadcrumbs-inner > span",
+              ".elementor-element-7264098 > .elementor-widget-container > h2",
+              "#menu-1-c9fa438 > .current-menu-item.menu-item-18.menu-item-type-custom > .elementor-item-active.elementor-item[aria-current=\"page\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              ".elementor-element-29eb55e.elementor-hidden-mobile[data-id=\"29eb55e\"] > .elementor-element-3519d63[data-eael-wrapper-link=\"eael-wrapper-link-3519d63\"][data-id=\"3519d63\"] > .eael-wrapper-link-3519d63.-",
+              ".eael-wrapper-link-37a3cda",
+              ".eael-wrapper-link-133c701"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.camara.gov.co/representantes/",
+      "final_url": "https://www.camara.gov.co/representantes/",
+      "status": 200,
+      "load_ms": 8535,
+      "axe": {
+        "score": 68,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#elementor-popup-modal-111113"
+            ]
+          },
+          {
+            "rule": "select-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla select-name)",
+            "help_en": "Select element must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/select-name?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#filtro-partido"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 367,
+            "examples": [
+              ".ast-breadcrumbs-inner > span",
+              "div[data-nombre=\"Aída Marina Quilcué Vivas\"] > .profile-info > .profile-detail:nth-child(2)",
+              "div[data-nombre=\"Aída Marina Quilcué Vivas\"] > .profile-info > .profile-detail:nth-child(3)"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              ".elementor-element-29eb55e.elementor-hidden-mobile[data-id=\"29eb55e\"] > .elementor-element-3519d63[data-eael-wrapper-link=\"eael-wrapper-link-3519d63\"][data-id=\"3519d63\"] > .eael-wrapper-link-3519d63.-",
+              ".eael-wrapper-link-37a3cda",
+              ".eael-wrapper-link-133c701"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.camara.gov.co/",
+      "final_url": "https://www.camara.gov.co/",
+      "status": 200,
+      "load_ms": 7698,
+      "axe": {
+        "score": 68,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#elementor-popup-modal-111113"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".elementor-loop-container"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 12,
+            "examples": [
+              ".elementor-element-29eb55e.elementor-hidden-desktop[data-id=\"29eb55e\"] > .elementor-element-3519d63[data-eael-wrapper-link=\"eael-wrapper-link-3519d63\"][data-id=\"3519d63\"] > .eael-wrapper-link-3519d63.",
+              ".eael-wrapper-link-6e8b7b2",
+              ".eael-wrapper-link-d5e50cc"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 2,
+            "examples": [
+              "strong:nth-child(3) > a",
+              ".elementor-element-f68a5f5 > .elementor-widget-container > .elementor-button-wrapper > .elementor-button.elementor-button-link.elementor-size-sm > .elementor-button-content-wrapper > .elementor-button"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/camara-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 34,
+        "accessibility": 84,
+        "best_practices": 73,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 4648,
+        "lcp_ms": 12272,
+        "tbt_ms": 211,
+        "cls": 0.401,
+        "speed_index_ms": 13404
+      },
+      "performance_runs": [
+        37,
+        34,
+        34
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-allowed-attr",
+            "title": "Los atributos `[aria-*]` no se corresponden con sus funciones"
+          },
+          {
+            "id": "aria-required-children",
+            "title": "A los elementos con un `[role]` ARIA que requieren que los elementos secundarios contengan un `[role]` específico les faltan algunos o todos los elementos secundarios necesarios."
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-size-responsive",
+            "title": "Muestra imágenes con una resolución baja"
+          }
+        ],
+        "seo": [
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 61,
+        "accessibility": 84,
+        "best_practices": 77,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 2132,
+        "lcp_ms": 4459,
+        "tbt_ms": 0,
+        "cls": 0.054,
+        "speed_index_ms": 5107
+      },
+      "performance_runs": [
+        62,
+        61,
+        59
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-allowed-attr",
+            "title": "Los atributos `[aria-*]` no se corresponden con sus funciones"
+          },
+          {
+            "id": "aria-required-children",
+            "title": "A los elementos con un `[role]` ARIA que requieren que los elementos secundarios contengan un `[role]` específico les faltan algunos o todos los elementos secundarios necesarios."
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          },
+          {
+            "id": "heading-order",
+            "title": "Los elementos de encabezado no aparecen en orden secuencial descendente"
+          }
+        ],
+        "best_practices": [],
+        "seo": [
+          {
+            "id": "crawlable-anchors",
+            "title": "Los enlaces no son rastreables"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 5,
+    "cases": 427,
+    "criteria": [
+      "1.3.1",
+      "1.4.3",
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "aria-allowed-attr",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+        "cases": 3
+      },
+      {
+        "rule": "aria-required-children",
+        "impact": "critical",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+        "cases": 1
+      },
+      {
+        "rule": "select-name",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla select-name)",
+        "cases": 1
+      },
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 384
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 38
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 1,
+  "scores": {
+    "accessibility": 77,
+    "mobile": 34,
+    "performance": 61,
+    "best_practices": 75,
+    "seo": 92,
+    "failed_resources": 100,
+    "overall": 70
+  },
+  "light": "amarillo"
+}

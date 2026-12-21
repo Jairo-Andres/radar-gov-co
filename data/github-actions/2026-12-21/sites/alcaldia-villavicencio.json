@@ -1,0 +1,295 @@
+{
+  "id": "alcaldia-villavicencio",
+  "name": "Alcaldía de Villavicencio",
+  "category": "Alcaldía",
+  "url": "https://www.villavicencio.gov.co/",
+  "audited_at": "2026-12-21T23:01:03+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.villavicencio.gov.co/",
+      "final_url": "https://villavicencio.gov.co/",
+      "status": 200,
+      "load_ms": 2819,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/alcaldia-villavicencio-desktop.jpg"
+    },
+    {
+      "url": "https://villavicencio.gov.co/mi-municipio/agencia-publica-de-empleo/",
+      "final_url": "https://villavicencio.gov.co/municipio/agencia-publica-de-empleo/",
+      "status": 200,
+      "load_ms": 1379,
+      "axe": {
+        "score": 94,
+        "violations": [
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              ".post-36201 > .elementor-post__card > .elementor-post__thumbnail__link",
+              ".post-36198 > .elementor-post__card > .elementor-post__thumbnail__link",
+              ".post-36194 > .elementor-post__card > .elementor-post__thumbnail__link"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://villavicencio.gov.co/mi-municipio/calendario-de-eventos/",
+      "final_url": "https://villavicencio.gov.co/municipio/calendario-de-eventos/",
+      "status": 200,
+      "load_ms": 1776,
+      "axe": {
+        "score": 94,
+        "violations": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 2,
+            "examples": [
+              ".is-home",
+              "a[rel=\"tag\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.villavicencio.gov.co/",
+      "final_url": "https://villavicencio.gov.co/",
+      "status": 200,
+      "load_ms": 4491,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/alcaldia-villavicencio-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 72,
+        "accessibility": 97,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 3846,
+        "lcp_ms": 4398,
+        "tbt_ms": 62,
+        "cls": 0.001,
+        "speed_index_ms": 5682
+      },
+      "performance_runs": [
+        72,
+        70,
+        75
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "interactive",
+            "title": "Tiempo necesario para interactuar"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Latencia potencial máxima de la primera interacción"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Los elementos con etiquetas de texto visibles no tienen nombres accesibles que coincidan."
+          }
+        ],
+        "best_practices": [],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 77,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 2046,
+        "lcp_ms": 2194,
+        "tbt_ms": 0,
+        "cls": 0.002,
+        "speed_index_ms": 2325
+      },
+      "performance_runs": [
+        75,
+        77,
+        81
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "unminified-javascript",
+            "title": "Minifica los recursos JavaScript"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce el contenido CSS que no se use"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Los elementos con etiquetas de texto visibles no tienen nombres accesibles que coincidan."
+          }
+        ],
+        "best_practices": [],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 2,
+    "cases": 6,
+    "criteria": [
+      "1.4.3",
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 2
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 4
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 98,
+    "mobile": 72,
+    "performance": 77,
+    "best_practices": 100,
+    "seo": 100,
+    "failed_resources": 100,
+    "overall": 90
+  },
+  "light": "verde"
+}

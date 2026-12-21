@@ -1,0 +1,304 @@
+{
+  "id": "minhacienda",
+  "name": "Ministerio de Hacienda y Crédito Público",
+  "category": "Ministerio",
+  "url": "https://www.minhacienda.gov.co/",
+  "audited_at": "2026-12-21T20:24:39+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.minhacienda.gov.co/",
+      "final_url": "https://www.minhacienda.gov.co/",
+      "status": 200,
+      "load_ms": 3736,
+      "axe": {
+        "score": 94,
+        "violations": [
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".component-image.overflow-hidden > a[target=\"_blank\"]",
+              "a[href$=\"colombia.co/\"]",
+              "a[href$=\"www.gov.co\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 95,
+      "viewport": "desktop",
+      "screenshot": "screenshots/minhacienda-desktop.jpg"
+    },
+    {
+      "url": "https://www.minhacienda.gov.co/",
+      "final_url": "https://validate.perfdrive.com/6d681a70928cb440a30ccb4f8b66356a/?ssa=16ed1221-9cd5-429c-a572-579c76a0bdd4&ssb=97850359710&ssc=https%3A%2F%2Fwww.minhacienda.gov.co%2F&ssi=7018e93b-cv6z-4430-a5c8-38f8cd1a3761&ssk=botmanager_support@radware.com&ssm=12437033682695088100271388163421&ssn=6e0f528681bd1d17209afd61b5da080bb0b4af7b5822-9215-4360-a032a8&sso=6b151338-d68919fe49d7acd2abf9bb11e3513dc1751e82c2d3488661&ssp=70523659321797822519179787022887118&ssq=09369128469653910589984696028220124556595&ssr=My40Mi4xNTcuMTY1&sst=RadarGovCo/1.0%20(proyecto%20academico;%20linkedin.com/in/jairo-andres31-analyst)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYjYzYWZjZGMtNTI1YS00NTUwLWJlZTctZjMwZGRjZDY5ZDkwMS0xNzk3ODg0Njk2ODY0MC0wMTM3YjQyZjRiODJhN2E5YzZhMTAiLCJyZCI6Im1pbmhhY2llbmRhLmdvdi5jbyIsIl9fdXptZiI6IjdmOTAwMGFmN2I1ODIyLTkyMTUtNDM2MC1hMzM4LWQ2ODkxOWZlNDlkNzEtMTc5Nzg4NDY5Njg2NDAtMDA2YWNhOTk4ZDkyZmM2NGM2YzEwIn0=",
+      "status": 200,
+      "load_ms": 585,
+      "axe": {
+        "score": 94,
+        "violations": [
+          {
+            "rule": "html-has-lang",
+            "impact": "serious",
+            "criteria": [
+              "3.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 3.1.1 (regla html-has-lang)",
+            "help_en": "<html> element must have a lang attribute",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/html-has-lang?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "html"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 1,
+      "viewport": "mobile",
+      "screenshot": "screenshots/minhacienda-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 84,
+        "accessibility": 88,
+        "best_practices": 92,
+        "seo": 83
+      },
+      "metrics": {
+        "fcp_ms": 3361,
+        "lcp_ms": 3528,
+        "tbt_ms": 0,
+        "cls": 0.002,
+        "speed_index_ms": 3361
+      },
+      "performance_runs": [
+        82,
+        85,
+        84
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "unsized-images",
+            "title": "Los elementos de imagen no tienen `width` y `height` explícitos"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "html-has-lang",
+            "title": "El elemento `<html>` no tiene un atributo `[lang]`"
+          },
+          {
+            "id": "landmark-one-main",
+            "title": "El documento no tiene un punto de referencia principal."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-size-responsive",
+            "title": "Muestra imágenes con una resolución baja"
+          },
+          {
+            "id": "doctype",
+            "title": "A la página le falta el DOCTYPE de HTML, por lo que se ha activado el modo Quirks"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "robots-txt",
+            "title": "robots.txt no es válido"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 94,
+        "accessibility": 88,
+        "best_practices": 96,
+        "seo": 83
+      },
+      "metrics": {
+        "fcp_ms": 1171,
+        "lcp_ms": 1212,
+        "tbt_ms": 0,
+        "cls": 0,
+        "speed_index_ms": 1171
+      },
+      "performance_runs": [
+        94,
+        94,
+        94
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "unsized-images",
+            "title": "Los elementos de imagen no tienen `width` y `height` explícitos"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "html-has-lang",
+            "title": "El elemento `<html>` no tiene un atributo `[lang]`"
+          },
+          {
+            "id": "landmark-one-main",
+            "title": "El documento no tiene un punto de referencia principal."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "doctype",
+            "title": "A la página le falta el DOCTYPE de HTML, por lo que se ha activado el modo Quirks"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "robots-txt",
+            "title": "robots.txt no es válido"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 2,
+    "cases": 4,
+    "criteria": [
+      "2.4.4",
+      "3.1.1",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "html-has-lang",
+        "impact": "serious",
+        "criteria": [
+          "3.1.1"
+        ],
+        "description": "No cumple el criterio WCAG 3.1.1 (regla html-has-lang)",
+        "cases": 1
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 3
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 96,
+  "scores": {
+    "accessibility": 91,
+    "mobile": 84,
+    "performance": 94,
+    "best_practices": 94,
+    "seo": 83,
+    "failed_resources": 100,
+    "overall": 90
+  },
+  "light": "verde"
+}

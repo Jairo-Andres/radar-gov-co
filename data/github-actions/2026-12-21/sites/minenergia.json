@@ -1,0 +1,18 @@
+{
+  "id": "minenergia",
+  "name": "Ministerio de Minas y Energía",
+  "category": "Ministerio",
+  "url": "https://www.minenergia.gov.co/",
+  "audited_at": "2026-12-21T21:38:15+00:00",
+  "status": "omitido_robots",
+  "pages": [],
+  "mobile": null,
+  "lighthouse": {
+    "mobile": null,
+    "desktop": null
+  },
+  "errors": [
+    "no se pudo leer robots.txt; se omite por prudencia"
+  ],
+  "robots": "robots.txt no disponible (Page.goto: Timeout 45000ms exceeded.)"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mincit",
+  "name": "Ministerio de Comercio",
+  "category": "Ministerio",
+  "url": "https://www.mincit.gov.co/",
+  "audited_at": "2026-12-21T21:34:46+00:00",
+  "status": "omitido_robots",
+  "pages": [],
+  "mobile": null,
+  "lighthouse": {
+    "mobile": null,
+    "desktop": null
+  },
+  "errors": [
+    "no se pudo leer robots.txt; se omite por prudencia"
+  ],
+  "robots": "robots.txt no disponible (Page.goto: Timeout 45000ms exceeded.)"
+}

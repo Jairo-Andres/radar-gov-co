@@ -1,0 +1,18 @@
+{
+  "id": "supersociedades",
+  "name": "Superintendencia de Sociedades",
+  "category": "Entidad nacional",
+  "url": "https://www.supersociedades.gov.co/",
+  "audited_at": "2026-12-21T22:16:25+00:00",
+  "status": "omitido_robots",
+  "pages": [],
+  "mobile": null,
+  "lighthouse": {
+    "mobile": null,
+    "desktop": null
+  },
+  "errors": [
+    "no se pudo leer robots.txt; se omite por prudencia"
+  ],
+  "robots": "robots.txt no disponible (Page.goto: Timeout 45000ms exceeded.)"
+}

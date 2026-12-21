@@ -1,0 +1,892 @@
+{
+  "id": "senado",
+  "name": "Senado de la República",
+  "category": "Entidad nacional",
+  "url": "https://www.senado.gov.co/",
+  "audited_at": "2026-12-21T22:02:11+00:00",
+  "status": "parcial",
+  "pages": [
+    {
+      "url": "https://www.senado.gov.co/",
+      "final_url": "https://www.senado.gov.co/",
+      "status": 200,
+      "load_ms": 4050,
+      "axe": {
+        "score": 26,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              "#sppb-ac-heading-1561930829456-key-0",
+              "#sppb-ac-heading-1560282343723-key-0",
+              "#sppb-ac-heading-1560282343725-key-0"
+            ]
+          },
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 9,
+            "examples": [
+              "#featured-slider-1562600988384 > .owl-nav > .owl-prev[role=\"presentation\"]",
+              "#featured-slider-1562600988384 > .owl-nav > .owl-next[role=\"presentation\"]",
+              "#featured-slider-1562600988384 > .owl-dots > .owl-dot:nth-child(1)"
+            ]
+          },
+          {
+            "rule": "aria-required-parent",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-parent)",
+            "help_en": "Certain ARIA roles must be contained by particular parents",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-parent?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              "#\\#sppb-content3-1",
+              "#\\#sppb-content3-2",
+              "#\\#sppb-content3-3"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"]"
+            ]
+          },
+          {
+            "rule": "aria-valid-attr-value",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr-value)",
+            "help_en": "ARIA attributes must conform to valid values",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr-value?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#\\#sppb-content3-1"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 38,
+            "examples": [
+              ".current-item > a[href=\"/index.php\"]",
+              ".sp-has-child.sp-menu-item:nth-child(9) > a[href$=\"el-senado\"]",
+              ".sp-has-child.sp-menu-item:nth-child(10) > a[href$=\"comisiones\"]"
+            ]
+          },
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+            "help_en": "Elements must only use permitted ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              ".sppb-accordion-icon-wrap",
+              "#sppb-ac-heading-1560282343723-key-0 > .sppb-toggle-direction[aria-label=\"Toggle Direction Icon 1\"]",
+              "#sppb-ac-heading-1560282343725-key-0 > .sppb-toggle-direction[aria-label=\"Toggle Direction Icon 1\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 5,
+            "examples": [
+              ".mainlevel:nth-child(2) > a",
+              ".mainlevel:nth-child(4) > a",
+              ".mainlevel:nth-child(6) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "listitem",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla listitem)",
+            "help_en": "<li> elements must be contained in a <ul> or <ol>",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/listitem?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > .active",
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > li:nth-child(2)",
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > li:nth-child(3)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/senado-desktop.jpg"
+    },
+    {
+      "url": "https://www.senado.gov.co/index.php",
+      "final_url": "https://www.senado.gov.co/index.php",
+      "status": 200,
+      "load_ms": 2063,
+      "axe": {
+        "score": 26,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              "#sppb-ac-heading-1561930829456-key-0",
+              "#sppb-ac-heading-1560282343723-key-0",
+              "#sppb-ac-heading-1560282343725-key-0"
+            ]
+          },
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 9,
+            "examples": [
+              "#featured-slider-1562600988384 > .owl-nav > .owl-prev[role=\"presentation\"]",
+              "#featured-slider-1562600988384 > .owl-nav > .owl-next[role=\"presentation\"]",
+              "#featured-slider-1562600988384 > .owl-dots > .owl-dot:nth-child(1)"
+            ]
+          },
+          {
+            "rule": "aria-required-parent",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-parent)",
+            "help_en": "Certain ARIA roles must be contained by particular parents",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-parent?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              "#\\#sppb-content3-1",
+              "#\\#sppb-content3-2",
+              "#\\#sppb-content3-3"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"]"
+            ]
+          },
+          {
+            "rule": "aria-valid-attr-value",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr-value)",
+            "help_en": "ARIA attributes must conform to valid values",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr-value?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#\\#sppb-content3-1"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 38,
+            "examples": [
+              ".current-item > a[href=\"/index.php\"]",
+              ".sp-has-child.sp-menu-item:nth-child(9) > a[href$=\"el-senado\"]",
+              ".sp-has-child.sp-menu-item:nth-child(10) > a[href$=\"comisiones\"]"
+            ]
+          },
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+            "help_en": "Elements must only use permitted ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              ".sppb-accordion-icon-wrap",
+              "#sppb-ac-heading-1560282343723-key-0 > .sppb-toggle-direction[aria-label=\"Toggle Direction Icon 1\"]",
+              "#sppb-ac-heading-1560282343725-key-0 > .sppb-toggle-direction[aria-label=\"Toggle Direction Icon 1\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 5,
+            "examples": [
+              ".mainlevel:nth-child(2) > a",
+              ".mainlevel:nth-child(4) > a",
+              ".mainlevel:nth-child(6) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "listitem",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla listitem)",
+            "help_en": "<li> elements must be contained in a <ul> or <ol>",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/listitem?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > .active",
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > li:nth-child(2)",
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > li:nth-child(3)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.senado.gov.co/index.php/el-senado",
+      "final_url": "https://www.senado.gov.co/index.php/el-senado",
+      "status": 200,
+      "load_ms": 1845,
+      "axe": {
+        "score": 26,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              "#sppb-ac-heading-1561930829456-key-0",
+              "#sppb-ac-heading-1560282343723-key-0",
+              "#sppb-ac-heading-1560282343725-key-0"
+            ]
+          },
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 9,
+            "examples": [
+              "#featured-slider-1562600988384 > .owl-nav > .owl-prev[role=\"presentation\"]",
+              "#featured-slider-1562600988384 > .owl-nav > .owl-next[role=\"presentation\"]",
+              "#featured-slider-1562600988384 > .owl-dots > .owl-dot:nth-child(1)"
+            ]
+          },
+          {
+            "rule": "aria-required-parent",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-parent)",
+            "help_en": "Certain ARIA roles must be contained by particular parents",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-parent?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              "#\\#sppb-content3-1",
+              "#\\#sppb-content3-2",
+              "#\\#sppb-content3-3"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"]"
+            ]
+          },
+          {
+            "rule": "aria-valid-attr-value",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr-value)",
+            "help_en": "ARIA attributes must conform to valid values",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr-value?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#\\#sppb-content3-1"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 38,
+            "examples": [
+              ".sp-menu-item:nth-child(8) > a[href=\"/index.php\"]",
+              ".current-item > a[href$=\"el-senado\"]",
+              ".sp-has-child.sp-menu-item:nth-child(10) > a[href$=\"comisiones\"]"
+            ]
+          },
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+            "help_en": "Elements must only use permitted ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=axeAPI",
+            "elements": 11,
+            "examples": [
+              ".sppb-accordion-icon-wrap",
+              "#sppb-ac-heading-1560282343723-key-0 > .sppb-toggle-direction[aria-label=\"Toggle Direction Icon 1\"]",
+              "#sppb-ac-heading-1560282343725-key-0 > .sppb-toggle-direction[aria-label=\"Toggle Direction Icon 1\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 5,
+            "examples": [
+              ".mainlevel:nth-child(2) > a",
+              ".mainlevel:nth-child(4) > a",
+              ".mainlevel:nth-child(6) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "listitem",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla listitem)",
+            "help_en": "<li> elements must be contained in a <ul> or <ol>",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/listitem?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > .active",
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > li:nth-child(2)",
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > li:nth-child(3)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.senado.gov.co/",
+      "final_url": "https://www.senado.gov.co/",
+      "status": 200,
+      "load_ms": 3945,
+      "axe": {
+        "score": 26,
+        "violations": [
+          {
+            "rule": "aria-allowed-attr",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+            "help_en": "Elements must only use supported ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr?application=axeAPI",
+            "elements": 10,
+            "examples": [
+              "#sppb-ac-heading-1560282343723-key-0",
+              "#sppb-ac-heading-1560282343725-key-0",
+              "#sppb-ac-heading-1560282343727-key-0"
+            ]
+          },
+          {
+            "rule": "button-name",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+            "help_en": "Buttons must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+            "elements": 9,
+            "examples": [
+              "#featured-slider-1562600988384 > .owl-nav > .owl-prev[role=\"presentation\"]",
+              "#featured-slider-1562600988384 > .owl-nav > .owl-next[role=\"presentation\"]",
+              "#featured-slider-1562600988384 > .owl-dots > .owl-dot:nth-child(1)"
+            ]
+          },
+          {
+            "rule": "aria-required-parent",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-parent)",
+            "help_en": "Certain ARIA roles must be contained by particular parents",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-parent?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              "#\\#sppb-content3-1",
+              "#\\#sppb-content3-2",
+              "#\\#sppb-content3-3"
+            ]
+          },
+          {
+            "rule": "aria-required-children",
+            "impact": "critical",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+            "help_en": "Certain ARIA roles must contain particular children",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-children?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"]"
+            ]
+          },
+          {
+            "rule": "aria-valid-attr-value",
+            "impact": "critical",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr-value)",
+            "help_en": "ARIA attributes must conform to valid values",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr-value?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "#\\#sppb-content3-1"
+            ]
+          },
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "criteria": [
+              "1.4.3"
+            ],
+            "level": "AA",
+            "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+            "help_en": "Elements must meet minimum color contrast ratio thresholds",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+            "elements": 23,
+            "examples": [
+              "#mod-finder-searchform129 > .btn.btn-primary.hasTooltip",
+              "#\\#sppb-content3-1",
+              "#\\#sppb-content3-2"
+            ]
+          },
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+            "help_en": "Elements must only use permitted ARIA attributes",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=axeAPI",
+            "elements": 10,
+            "examples": [
+              "#sppb-ac-heading-1560282343723-key-0 > .sppb-toggle-direction[aria-label=\"Toggle Direction Icon 1\"]",
+              "#sppb-ac-heading-1560282343725-key-0 > .sppb-toggle-direction[aria-label=\"Toggle Direction Icon 1\"]",
+              "#sppb-ac-heading-1560282343727-key-0 > .sppb-toggle-direction[aria-label=\"Toggle Direction Icon 1\"]"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 5,
+            "examples": [
+              ".mainlevel:nth-child(2) > a",
+              ".mainlevel:nth-child(4) > a",
+              ".mainlevel:nth-child(6) > a[target=\"_blank\"]"
+            ]
+          },
+          {
+            "rule": "listitem",
+            "impact": "serious",
+            "criteria": [
+              "1.3.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.3.1 (regla listitem)",
+            "help_en": "<li> elements must be contained in a <ul> or <ol>",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/listitem?application=axeAPI",
+            "elements": 4,
+            "examples": [
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > .active",
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > li:nth-child(2)",
+              ".sppb-addon-tab.my-class.sppb-addon > .tabs-tab.sppb-tab.sppb-addon-content > .sppb-nav-tabs.sppb-nav[role=\"tablist\"] > li:nth-child(3)"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/senado-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 1,
+      "categories": {
+        "performance": 40,
+        "accessibility": 60,
+        "best_practices": 73,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp_ms": 5502,
+        "lcp_ms": 11367,
+        "tbt_ms": 303,
+        "cls": 0.237,
+        "speed_index_ms": 7574
+      },
+      "performance_runs": [
+        40
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Latencia de solicitud del documento"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "Desglose de LCP"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "modern-http-insight",
+            "title": "HTTP moderno"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "aria-allowed-attr",
+            "title": "Los atributos `[aria-*]` no se corresponden con sus funciones"
+          },
+          {
+            "id": "aria-required-children",
+            "title": "A los elementos con un `[role]` ARIA que requieren que los elementos secundarios contengan un `[role]` específico les faltan algunos o todos los elementos secundarios necesarios."
+          },
+          {
+            "id": "aria-required-parent",
+            "title": "Los atributos `[role]` no están incluidos dentro de los elementos principales obligatorios"
+          },
+          {
+            "id": "aria-valid-attr-value",
+            "title": "Los atributos `[aria-*]` no tienen valores válidos"
+          },
+          {
+            "id": "button-name",
+            "title": "Los botones no tienen nombres accesibles"
+          },
+          {
+            "id": "aria-prohibited-attr",
+            "title": "Los elementos usan atributos ARIA prohibidos"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Los colores de fondo y de primer plano no tienen una relación de contraste adecuada."
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "image-size-responsive",
+            "title": "Muestra imágenes con una resolución baja"
+          }
+        ],
+        "seo": []
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": null
+  },
+  "errors": [
+    "Lighthouse (mobile): 2 de 3 corridas no pudieron analizar la página",
+    "Lighthouse (desktop): 3 de 3 corridas no pudieron analizar la página"
+  ],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 9,
+    "cases": 252,
+    "criteria": [
+      "1.3.1",
+      "1.4.3",
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "aria-allowed-attr",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-allowed-attr)",
+        "cases": 33
+      },
+      {
+        "rule": "aria-required-children",
+        "impact": "critical",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-children)",
+        "cases": 3
+      },
+      {
+        "rule": "aria-required-parent",
+        "impact": "critical",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla aria-required-parent)",
+        "cases": 12
+      },
+      {
+        "rule": "aria-valid-attr-value",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-valid-attr-value)",
+        "cases": 3
+      },
+      {
+        "rule": "button-name",
+        "impact": "critical",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla button-name)",
+        "cases": 27
+      },
+      {
+        "rule": "aria-prohibited-attr",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla aria-prohibited-attr)",
+        "cases": 33
+      },
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "criteria": [
+          "1.4.3"
+        ],
+        "description": "No cumple el criterio WCAG 1.4.3 (regla color-contrast)",
+        "cases": 114
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 15
+      },
+      {
+        "rule": "listitem",
+        "impact": "serious",
+        "criteria": [
+          "1.3.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.3.1 (regla listitem)",
+        "cases": 12
+      }
+    ]
+  },
+  "failed_resources_first_party": 0,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 43,
+    "mobile": 40,
+    "performance": null,
+    "best_practices": 73,
+    "seo": 100,
+    "failed_resources": 100,
+    "overall": 59
+  },
+  "light": "amarillo"
+}

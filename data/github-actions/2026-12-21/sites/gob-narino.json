@@ -1,0 +1,209 @@
+{
+  "id": "gob-narino",
+  "name": "Gobernación de Nariño",
+  "category": "Gobernación",
+  "url": "https://narino.gov.co/",
+  "audited_at": "2026-12-21T22:47:47+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://narino.gov.co/",
+      "final_url": "https://narino.gov.co/",
+      "status": 200,
+      "load_ms": 433,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [
+        {
+          "url": "https://narino.gov.co/z0f76a1d14fd21a8fb5fd0d03e0fdc3d3cedae52f?id=a6105c0a611b41b08f1209506350279e&ts=1797893272&wsidchk=10195915&pdata=https%253A%252F%252Fnarino.gov.co&cttl=0&failedChecks=webdriverCheck",
+          "status": 404,
+          "type": "xhr",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "desktop",
+      "screenshot": "screenshots/gob-narino-desktop.jpg"
+    },
+    {
+      "url": "https://narino.gov.co/",
+      "final_url": "https://narino.gov.co/",
+      "status": 200,
+      "load_ms": 166,
+      "axe": {
+        "score": 100,
+        "violations": []
+      },
+      "failed_resources": [
+        {
+          "url": "https://narino.gov.co/z0f76a1d14fd21a8fb5fd0d03e0fdc3d3cedae52f?id=a6105c0a611b41b08f1209506350279e&ts=1797893280&wsidchk=9727893&pdata=https%253A%252F%252Fnarino.gov.co&cttl=0&failedChecks=webdriverCheck",
+          "status": 404,
+          "type": "xhr",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 0,
+      "viewport": "mobile",
+      "screenshot": "screenshots/gob-narino-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 100,
+        "accessibility": 94,
+        "best_practices": 96,
+        "seo": 91
+      },
+      "metrics": {
+        "fcp_ms": 876,
+        "lcp_ms": 876,
+        "tbt_ms": 0,
+        "cls": 0,
+        "speed_index_ms": 876
+      },
+      "performance_runs": [
+        100,
+        100,
+        100
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "bf-cache",
+            "title": "La página ha impedido la restauración de la caché de páginas completas"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "landmark-one-main",
+            "title": "El documento no tiene un punto de referencia principal."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 100,
+        "accessibility": 94,
+        "best_practices": 96,
+        "seo": 91
+      },
+      "metrics": {
+        "fcp_ms": 320,
+        "lcp_ms": 320,
+        "tbt_ms": 0,
+        "cls": 0,
+        "speed_index_ms": 320
+      },
+      "performance_runs": [
+        100,
+        100,
+        100
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "bf-cache",
+            "title": "La página ha impedido la restauración de la caché de páginas completas"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "landmark-one-main",
+            "title": "El documento no tiene un punto de referencia principal."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 0,
+  "wcag": {
+    "rules_count": 0,
+    "cases": 0,
+    "criteria": [],
+    "rules": []
+  },
+  "failed_resources_first_party": 2,
+  "third_party_failures": 0,
+  "scores": {
+    "accessibility": 97,
+    "mobile": 100,
+    "performance": 100,
+    "best_practices": 96,
+    "seo": 91,
+    "failed_resources": 80,
+    "overall": 96
+  },
+  "light": "verde"
+}

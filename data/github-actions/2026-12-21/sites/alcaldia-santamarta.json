@@ -1,0 +1,504 @@
+{
+  "id": "alcaldia-santamarta",
+  "name": "Alcaldía de Santa Marta",
+  "category": "Alcaldía",
+  "url": "https://www.santamarta.gov.co/",
+  "audited_at": "2026-12-21T23:04:15+00:00",
+  "status": "ok",
+  "pages": [
+    {
+      "url": "https://www.santamarta.gov.co/",
+      "final_url": "https://www.santamarta.gov.co/",
+      "status": 200,
+      "load_ms": 1516,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "image-alt",
+            "impact": "critical",
+            "criteria": [
+              "1.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+            "help_en": "Images must have alternative text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".view-general-home > .view-content.row > .views-row-1.views-row-first.views-row-odd > .node-news-article.node-teaser > .field-name-field-image.field-type-image.field > .field-items > .field-item.even ",
+              ".view-general-home > .view-content.row > .views-row-2.views-row-even.views-row > .node-news-article.node-teaser > .field-name-field-image.field-type-image.field > .field-items > .field-item.even > img",
+              ".view-general-home > .view-content.row > .views-row-3.views-row-last.views-row-odd > .node-news-article.node-teaser > .field-name-field-image.field-type-image.field > .field-items > .field-item.even >"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 6,
+            "examples": [
+              ".sf-depth-1[href=\"/\"][title=\"\"]",
+              "#impuestos > .row > .col-md-3.col-sm-3.col-xs-12:nth-child(4) > a[target=\"_blank\"]",
+              ".stbe-social-links__item:nth-child(1) > a"
+            ]
+          },
+          {
+            "rule": "frame-title",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla frame-title)",
+            "help_en": "Frames must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/frame-title?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".lightwidget-widget"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.santamarta.gov.co/sites/all/themes/bootstrap/img/Gobierno.png",
+          "status": 404,
+          "type": "image",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 14,
+      "viewport": "desktop",
+      "screenshot": "screenshots/alcaldia-santamarta-desktop.jpg"
+    },
+    {
+      "url": "https://www.santamarta.gov.co/accesibilidad",
+      "final_url": "https://www.santamarta.gov.co/accesibilidad",
+      "status": 403,
+      "load_ms": 316,
+      "axe": {
+        "score": 90,
+        "violations": [
+          {
+            "rule": "meta-refresh",
+            "impact": "critical",
+            "criteria": [
+              "2.2.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 2.2.1 (regla meta-refresh)",
+            "help_en": "Delayed refresh under 20 hours must not be used",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/meta-refresh?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "meta[http-equiv=\"refresh\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.santamarta.gov.co/accesibilidad",
+          "status": 403,
+          "type": "document",
+          "first_party": true,
+          "kind": "blocked"
+        }
+      ],
+      "third_party_failures": 2,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.santamarta.gov.co/pqrsd",
+      "final_url": "https://www.santamarta.gov.co/pqrsd",
+      "status": 403,
+      "load_ms": 265,
+      "axe": {
+        "score": 90,
+        "violations": [
+          {
+            "rule": "meta-refresh",
+            "impact": "critical",
+            "criteria": [
+              "2.2.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 2.2.1 (regla meta-refresh)",
+            "help_en": "Delayed refresh under 20 hours must not be used",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/meta-refresh?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              "meta[http-equiv=\"refresh\"]"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.santamarta.gov.co/pqrsd",
+          "status": 403,
+          "type": "document",
+          "first_party": true,
+          "kind": "blocked"
+        }
+      ],
+      "third_party_failures": 2,
+      "viewport": "desktop"
+    },
+    {
+      "url": "https://www.santamarta.gov.co/",
+      "final_url": "https://www.santamarta.gov.co/",
+      "status": 200,
+      "load_ms": 1750,
+      "axe": {
+        "score": 78,
+        "violations": [
+          {
+            "rule": "image-alt",
+            "impact": "critical",
+            "criteria": [
+              "1.1.1"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+            "help_en": "Images must have alternative text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+            "elements": 3,
+            "examples": [
+              ".view-general-home > .view-content.row > .views-row-1.views-row-first.views-row-odd > .node-news-article.node-teaser > .field-name-field-image.field-type-image.field > .field-items > .field-item.even ",
+              ".view-general-home > .view-content.row > .views-row-2.views-row-even.views-row > .node-news-article.node-teaser > .field-name-field-image.field-type-image.field > .field-items > .field-item.even > img",
+              ".view-general-home > .view-content.row > .views-row-3.views-row-last.views-row-odd > .node-news-article.node-teaser > .field-name-field-image.field-type-image.field > .field-items > .field-item.even >"
+            ]
+          },
+          {
+            "rule": "link-name",
+            "impact": "serious",
+            "criteria": [
+              "2.4.4",
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+            "help_en": "Links must have discernible text",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+            "elements": 5,
+            "examples": [
+              "#impuestos > .row > .col-md-3.col-sm-3.col-xs-12:nth-child(4) > a[target=\"_blank\"]",
+              ".stbe-social-links__item:nth-child(1) > a",
+              ".stbe-social-links__item:nth-child(2) > a"
+            ]
+          },
+          {
+            "rule": "frame-title",
+            "impact": "serious",
+            "criteria": [
+              "4.1.2"
+            ],
+            "level": "A",
+            "description": "No cumple el criterio WCAG 4.1.2 (regla frame-title)",
+            "help_en": "Frames must have an accessible name",
+            "help_url": "https://dequeuniversity.com/rules/axe/4.13/frame-title?application=axeAPI",
+            "elements": 1,
+            "examples": [
+              ".lightwidget-widget"
+            ]
+          }
+        ]
+      },
+      "failed_resources": [
+        {
+          "url": "https://www.santamarta.gov.co/sites/all/themes/bootstrap/img/Gobierno.png",
+          "status": 404,
+          "type": "image",
+          "first_party": true,
+          "kind": "http"
+        }
+      ],
+      "third_party_failures": 14,
+      "viewport": "mobile",
+      "screenshot": "screenshots/alcaldia-santamarta-mobile.jpg"
+    }
+  ],
+  "mobile": {
+    "viewport_meta": true,
+    "horizontal_overflow": false,
+    "scroll_width": 390,
+    "viewport_width": 390,
+    "screen_width": 390,
+    "readings_scroll_width": [
+      390,
+      390
+    ],
+    "overflow_px": 0
+  },
+  "lighthouse": {
+    "mobile": {
+      "runs": 3,
+      "categories": {
+        "performance": 37,
+        "accessibility": 85,
+        "best_practices": 50,
+        "seo": 85
+      },
+      "metrics": {
+        "fcp_ms": 4876,
+        "lcp_ms": 265065,
+        "tbt_ms": 653,
+        "cls": 0,
+        "speed_index_ms": 29276
+      },
+      "performance_runs": [
+        40,
+        37,
+        34
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Solicitudes que bloquean el renderizado"
+          },
+          {
+            "id": "interactive",
+            "title": "Tiempo necesario para interactuar"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "image-alt",
+            "title": "Los elementos de imagen no tienen ningún atributo `[alt]`"
+          },
+          {
+            "id": "frame-title",
+            "title": "Los elementos `<frame>` o `<iframe>` no tienen título"
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          },
+          {
+            "id": "target-size",
+            "title": "Las áreas táctiles no tienen un tamaño o un espaciado suficientes."
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "deprecations",
+            "title": "Usa API obsoletas"
+          },
+          {
+            "id": "image-aspect-ratio",
+            "title": "Muestra imágenes con una relación de aspecto incorrecta"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "image-alt",
+            "title": "Los elementos de imagen no tienen ningún atributo `[alt]`"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    },
+    "desktop": {
+      "runs": 3,
+      "categories": {
+        "performance": 44,
+        "accessibility": 89,
+        "best_practices": 50,
+        "seo": 85
+      },
+      "metrics": {
+        "fcp_ms": 1062,
+        "lcp_ms": 38560,
+        "tbt_ms": 34,
+        "cls": 0.439,
+        "speed_index_ms": 5763
+      },
+      "performance_runs": [
+        41,
+        44,
+        44
+      ],
+      "failed_audits": {
+        "performance": [
+          {
+            "id": "cache-insight",
+            "title": "Usar tiempos de vida de caché eficientes"
+          },
+          {
+            "id": "cls-culprits-insight",
+            "title": "Causantes de los cambios de diseño"
+          },
+          {
+            "id": "font-display-insight",
+            "title": "Visualización de fuentes"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Redistribución forzada"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Mejorar la entrega de imágenes"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "Descubrimiento de solicitudes de LCP"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "JavaScript antiguo"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Árbol de dependencia de red"
+          }
+        ],
+        "accessibility": [
+          {
+            "id": "image-alt",
+            "title": "Los elementos de imagen no tienen ningún atributo `[alt]`"
+          },
+          {
+            "id": "frame-title",
+            "title": "Los elementos `<frame>` o `<iframe>` no tienen título"
+          },
+          {
+            "id": "link-name",
+            "title": "Los enlaces no tienen nombres reconocibles"
+          }
+        ],
+        "best_practices": [
+          {
+            "id": "deprecations",
+            "title": "Usa API obsoletas"
+          },
+          {
+            "id": "image-aspect-ratio",
+            "title": "Muestra imágenes con una relación de aspecto incorrecta"
+          },
+          {
+            "id": "errors-in-console",
+            "title": "Se han registrado errores del navegador en la consola"
+          }
+        ],
+        "seo": [
+          {
+            "id": "meta-description",
+            "title": "El documento no tiene una metadescripción"
+          },
+          {
+            "id": "image-alt",
+            "title": "Los elementos de imagen no tienen ningún atributo `[alt]`"
+          }
+        ]
+      },
+      "lighthouse_version": "13.5.0"
+    }
+  },
+  "errors": [],
+  "robots": "ok",
+  "failed_resources_unverified": 2,
+  "wcag": {
+    "rules_count": 4,
+    "cases": 12,
+    "criteria": [
+      "1.1.1",
+      "2.2.1",
+      "2.4.4",
+      "4.1.2"
+    ],
+    "rules": [
+      {
+        "rule": "image-alt",
+        "impact": "critical",
+        "criteria": [
+          "1.1.1"
+        ],
+        "description": "No cumple el criterio WCAG 1.1.1 (regla image-alt)",
+        "cases": 3
+      },
+      {
+        "rule": "meta-refresh",
+        "impact": "critical",
+        "criteria": [
+          "2.2.1"
+        ],
+        "description": "No cumple el criterio WCAG 2.2.1 (regla meta-refresh)",
+        "cases": 2
+      },
+      {
+        "rule": "frame-title",
+        "impact": "serious",
+        "criteria": [
+          "4.1.2"
+        ],
+        "description": "No cumple el criterio WCAG 4.1.2 (regla frame-title)",
+        "cases": 1
+      },
+      {
+        "rule": "link-name",
+        "impact": "serious",
+        "criteria": [
+          "2.4.4",
+          "4.1.2"
+        ],
+        "description": "No cumple los criterios WCAG 2.4.4, 4.1.2 (regla link-name)",
+        "cases": 6
+      }
+    ]
+  },
+  "failed_resources_first_party": 1,
+  "third_party_failures": 32,
+  "scores": {
+    "accessibility": 86,
+    "mobile": 37,
+    "performance": 44,
+    "best_practices": 50,
+    "seo": 85,
+    "failed_resources": 90,
+    "overall": 67
+  },
+  "light": "amarillo"
+}
