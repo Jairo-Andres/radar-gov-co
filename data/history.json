@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:10:18+00:00",
+  "generated_at": "2026-12-29T00:20:58+00:00",
   "official_origin": "github-actions",
   "origins": {
     "github-actions": {
@@ -147,6 +147,18 @@
             "rojo": 0,
             "sin_dato": 15
           }
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "github-actions/2026-12-28/summary.json",
+          "sites_audited": 61,
+          "average_overall": 72,
+          "lights": {
+            "verde": 10,
+            "amarillo": 41,
+            "rojo": 0,
+            "sin_dato": 10
+          }
         }
       ],
       "sites": {
@@ -226,9 +238,15 @@
               "overall": 84,
               "rank": 8,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 78,
+              "rank": 11,
+              "light": "amarillo"
             }
           ],
-          "change": 8
+          "change": -6
         },
         "minhacienda": {
           "name": "Ministerio de Hacienda y Crédito Público",
@@ -306,9 +324,15 @@
               "overall": 90,
               "rank": 4,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 91,
+              "rank": 4,
+              "light": "verde"
             }
           ],
-          "change": -1
+          "change": 1
         },
         "migracion": {
           "name": "Migración Colombia",
@@ -386,9 +410,15 @@
               "overall": 86,
               "rank": 6,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 87,
+              "rank": 5,
+              "light": "verde"
             }
           ],
-          "change": -1
+          "change": 1
         },
         "mininterior": {
           "name": "Ministerio del Interior",
@@ -466,9 +496,15 @@
               "overall": 80,
               "rank": 10,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 84,
+              "rank": 6,
+              "light": "verde"
             }
           ],
-          "change": -3
+          "change": 4
         },
         "dane": {
           "name": "DANE",
@@ -543,6 +579,12 @@
             },
             {
               "date": "2026-12-21",
+              "overall": 76,
+              "rank": 14,
+              "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
               "overall": 76,
               "rank": 14,
               "light": "amarillo"
@@ -626,9 +668,15 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 78,
+              "rank": 11,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": -2
         },
         "minagricultura": {
           "name": "Ministerio de Agricultura y Desarrollo Rural",
@@ -706,9 +754,15 @@
               "overall": 80,
               "rank": 10,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 82,
+              "rank": 8,
+              "light": "verde"
             }
           ],
-          "change": -5
+          "change": 2
         },
         "cancilleria": {
           "name": "Ministerio de Relaciones Exteriores",
@@ -783,6 +837,12 @@
             },
             {
               "date": "2026-12-21",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
               "overall": null,
               "rank": null,
               "light": "sin_dato"
@@ -866,9 +926,15 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 70,
+              "rank": 25,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": -3
         },
         "dian": {
           "name": "DIAN",
@@ -946,9 +1012,15 @@
               "overall": 65,
               "rank": 34,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 72,
+              "rank": 21,
+              "light": "amarillo"
             }
           ],
-          "change": -5
+          "change": 7
         },
         "minjusticia": {
           "name": "Ministerio de Justicia y del Derecho",
@@ -1026,9 +1098,15 @@
               "overall": 68,
               "rank": 26,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 69,
+              "rank": 29,
+              "light": "amarillo"
             }
           ],
-          "change": -2
+          "change": 1
         },
         "minambiente": {
           "name": "Ministerio de Ambiente y Desarrollo Sostenible",
@@ -1105,6 +1183,12 @@
               "date": "2026-12-21",
               "overall": 66,
               "rank": 32,
+              "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 66,
+              "rank": 35,
               "light": "amarillo"
             }
           ],
@@ -1186,9 +1270,15 @@
               "overall": 67,
               "rank": 29,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 68,
+              "rank": 30,
+              "light": "amarillo"
             }
           ],
-          "change": -1
+          "change": 1
         },
         "icbf": {
           "name": "ICBF",
@@ -1266,9 +1356,15 @@
               "overall": 66,
               "rank": 32,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 65,
+              "rank": 38,
+              "light": "amarillo"
             }
           ],
-          "change": 0
+          "change": -1
         },
         "alcaldia-bogota": {
           "name": "Alcaldía de Bogotá",
@@ -1346,9 +1442,15 @@
               "overall": 67,
               "rank": 29,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 75,
+              "rank": 17,
+              "light": "amarillo"
             }
           ],
-          "change": -1
+          "change": 8
         },
         "dnp": {
           "name": "Departamento Nacional de Planeación",
@@ -1426,9 +1528,15 @@
               "overall": 74,
               "rank": 16,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 74,
+              "rank": 18,
+              "light": "amarillo"
             }
           ],
-          "change": -1
+          "change": 0
         },
         "minsalud": {
           "name": "Ministerio de Salud y Protección Social",
@@ -1506,9 +1614,15 @@
               "overall": 68,
               "rank": 26,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 66,
+              "rank": 35,
+              "light": "amarillo"
             }
           ],
-          "change": 3
+          "change": -2
         },
         "alcaldia-bucaramanga": {
           "name": "Alcaldía de Bucaramanga",
@@ -1586,9 +1700,15 @@
               "overall": 100,
               "rank": 1,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 100,
+              "rank": 1,
+              "light": "verde"
             }
           ],
-          "change": 1
+          "change": 0
         },
         "gov-co": {
           "name": "Portal Único del Estado (GOV.CO)",
@@ -1666,9 +1786,15 @@
               "overall": 91,
               "rank": 3,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 93,
+              "rank": 2,
+              "light": "verde"
             }
           ],
-          "change": -2
+          "change": 2
         },
         "minvivienda": {
           "name": "Ministerio de Vivienda",
@@ -1746,9 +1872,15 @@
               "overall": 68,
               "rank": 26,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 68,
+              "rank": 30,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": 0
         },
         "procuraduria": {
           "name": "Procuraduría General de la Nación",
@@ -1826,9 +1958,15 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 52,
+              "rank": 51,
+              "light": "amarillo"
             }
           ],
-          "change": 3
+          "change": -12
         },
         "policia": {
           "name": "Policía Nacional",
@@ -1906,9 +2044,15 @@
               "overall": 63,
               "rank": 37,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 64,
+              "rank": 41,
+              "light": "amarillo"
             }
           ],
-          "change": -1
+          "change": 1
         },
         "mintransporte": {
           "name": "Ministerio de Transporte",
@@ -1986,9 +2130,15 @@
               "overall": 57,
               "rank": 45,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 58,
+              "rank": 49,
+              "light": "amarillo"
             }
           ],
-          "change": 2
+          "change": 1
         },
         "alcaldia-medellin": {
           "name": "Alcaldía de Medellín",
@@ -2066,9 +2216,15 @@
               "overall": 53,
               "rank": 46,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 56,
+              "rank": 50,
+              "light": "amarillo"
             }
           ],
-          "change": -4
+          "change": 3
         },
         "alcaldia-cali": {
           "name": "Alcaldía de Cali",
@@ -2146,6 +2302,12 @@
               "overall": 71,
               "rank": 21,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
             }
           ],
           "change": 0
@@ -2223,6 +2385,12 @@
             },
             {
               "date": "2026-12-21",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
               "overall": null,
               "rank": null,
               "light": "sin_dato"
@@ -2306,9 +2474,15 @@
               "overall": 70,
               "rank": 23,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 73,
+              "rank": 20,
+              "light": "amarillo"
             }
           ],
-          "change": 0
+          "change": 3
         },
         "mintrabajo": {
           "name": "Ministerio del Trabajo",
@@ -2383,6 +2557,12 @@
             },
             {
               "date": "2026-12-21",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
               "overall": null,
               "rank": null,
               "light": "sin_dato"
@@ -2466,6 +2646,12 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
             }
           ],
           "change": null
@@ -2546,6 +2732,12 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
             }
           ],
           "change": null
@@ -2566,9 +2758,15 @@
               "overall": 86,
               "rank": 6,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 81,
+              "rank": 9,
+              "light": "verde"
             }
           ],
-          "change": -2
+          "change": -5
         },
         "gob-atlantico": {
           "name": "Gobernación del Atlántico",
@@ -2586,9 +2784,15 @@
               "overall": 81,
               "rank": 9,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 84,
+              "rank": 6,
+              "light": "verde"
             }
           ],
-          "change": 2
+          "change": 3
         },
         "alcaldia-villavicencio": {
           "name": "Alcaldía de Villavicencio",
@@ -2606,9 +2810,15 @@
               "overall": 90,
               "rank": 4,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 92,
+              "rank": 3,
+              "light": "verde"
             }
           ],
-          "change": 14
+          "change": 2
         },
         "gob-antioquia": {
           "name": "Gobernación de Antioquia",
@@ -2626,9 +2836,15 @@
               "overall": 77,
               "rank": 12,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 77,
+              "rank": 13,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": 0
         },
         "mincultura": {
           "name": "Ministerio de las Culturas",
@@ -2646,9 +2862,15 @@
               "overall": 75,
               "rank": 15,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 81,
+              "rank": 9,
+              "light": "verde"
             }
           ],
-          "change": -1
+          "change": 6
         },
         "alcaldia-pasto": {
           "name": "Alcaldía de Pasto",
@@ -2666,9 +2888,15 @@
               "overall": 74,
               "rank": 16,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 74,
+              "rank": 18,
+              "light": "amarillo"
             }
           ],
-          "change": -1
+          "change": 0
         },
         "colpensiones": {
           "name": "Colpensiones",
@@ -2686,9 +2914,15 @@
               "overall": 77,
               "rank": 12,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 76,
+              "rank": 14,
+              "light": "amarillo"
             }
           ],
-          "change": 2
+          "change": -1
         },
         "alcaldia-manizales": {
           "name": "Alcaldía de Manizales",
@@ -2706,9 +2940,15 @@
               "overall": 74,
               "rank": 16,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 72,
+              "rank": 21,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": -2
         },
         "funcionpublica": {
           "name": "Función Pública",
@@ -2726,9 +2966,15 @@
               "overall": 73,
               "rank": 19,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 72,
+              "rank": 21,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": -1
         },
         "ideam": {
           "name": "IDEAM",
@@ -2746,9 +2992,15 @@
               "overall": 71,
               "rank": 21,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 72,
+              "rank": 21,
+              "light": "amarillo"
             }
           ],
-          "change": -1
+          "change": 1
         },
         "minciencias": {
           "name": "Ministerio de Ciencia",
@@ -2766,9 +3018,15 @@
               "overall": 73,
               "rank": 19,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 76,
+              "rank": 14,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": 3
         },
         "camara": {
           "name": "Cámara de Representantes",
@@ -2786,9 +3044,15 @@
               "overall": 70,
               "rank": 23,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 70,
+              "rank": 25,
+              "light": "amarillo"
             }
           ],
-          "change": -1
+          "change": 0
         },
         "colombiacompra": {
           "name": "Colombia Compra Eficiente",
@@ -2806,9 +3070,15 @@
               "overall": 70,
               "rank": 23,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 68,
+              "rank": 30,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": -2
         },
         "alcaldia-ibague": {
           "name": "Alcaldía de Ibagué",
@@ -2826,9 +3096,15 @@
               "overall": 62,
               "rank": 38,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 62,
+              "rank": 45,
+              "light": "amarillo"
             }
           ],
-          "change": -5
+          "change": 0
         },
         "alcaldia-santamarta": {
           "name": "Alcaldía de Santa Marta",
@@ -2846,9 +3122,15 @@
               "overall": 67,
               "rank": 29,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 65,
+              "rank": 38,
+              "light": "amarillo"
             }
           ],
-          "change": 0
+          "change": -2
         },
         "icetex": {
           "name": "ICETEX",
@@ -2866,9 +3148,15 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 70,
+              "rank": 25,
+              "light": "amarillo"
             }
           ],
-          "change": null
+          "change": 3
         },
         "mincit": {
           "name": "Ministerio de Comercio",
@@ -2886,9 +3174,15 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 66,
+              "rank": 35,
+              "light": "amarillo"
             }
           ],
-          "change": null
+          "change": 0
         },
         "gob-narino": {
           "name": "Gobernación de Nariño",
@@ -2906,9 +3200,15 @@
               "overall": 96,
               "rank": 2,
               "light": "verde"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 67,
+              "rank": 34,
+              "light": "amarillo"
             }
           ],
-          "change": 31
+          "change": -29
         },
         "gob-valle": {
           "name": "Gobernación del Valle del Cauca",
@@ -2926,9 +3226,15 @@
               "overall": 65,
               "rank": 34,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 68,
+              "rank": 30,
+              "light": "amarillo"
             }
           ],
-          "change": 0
+          "change": 3
         },
         "mindeporte": {
           "name": "Ministerio del Deporte",
@@ -2946,9 +3252,15 @@
               "overall": 65,
               "rank": 34,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 70,
+              "rank": 25,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": 5
         },
         "minenergia": {
           "name": "Ministerio de Minas y Energía",
@@ -2966,9 +3278,15 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 63,
+              "rank": 42,
+              "light": "amarillo"
             }
           ],
-          "change": null
+          "change": -1
         },
         "defensoria": {
           "name": "Defensoría del Pueblo",
@@ -2986,9 +3304,15 @@
               "overall": 60,
               "rank": 40,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 62,
+              "rank": 45,
+              "light": "amarillo"
             }
           ],
-          "change": -2
+          "change": 2
         },
         "alcaldia-pereira": {
           "name": "Alcaldía de Pereira",
@@ -3006,9 +3330,15 @@
               "overall": 61,
               "rank": 39,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 65,
+              "rank": 38,
+              "light": "amarillo"
             }
           ],
-          "change": 0
+          "change": 4
         },
         "superfinanciera": {
           "name": "Superintendencia Financiera",
@@ -3026,9 +3356,15 @@
               "overall": 59,
               "rank": 43,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 59,
+              "rank": 47,
+              "light": "amarillo"
             }
           ],
-          "change": -2
+          "change": 0
         },
         "gob-santander": {
           "name": "Gobernación de Santander",
@@ -3046,9 +3382,15 @@
               "overall": 60,
               "rank": 40,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 63,
+              "rank": 42,
+              "light": "amarillo"
             }
           ],
-          "change": 0
+          "change": 3
         },
         "datos-gov-co": {
           "name": "Portal de Datos Abiertos",
@@ -3066,9 +3408,15 @@
               "overall": 60,
               "rank": 40,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 63,
+              "rank": 42,
+              "light": "amarillo"
             }
           ],
-          "change": 2
+          "change": 3
         },
         "senado": {
           "name": "Senado de la República",
@@ -3086,9 +3434,15 @@
               "overall": 59,
               "rank": 43,
               "light": "amarillo"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": 59,
+              "rank": 47,
+              "light": "amarillo"
             }
           ],
-          "change": 1
+          "change": 0
         },
         "fiscalia": {
           "name": "Fiscalía General de la Nación",
@@ -3103,6 +3457,12 @@
             },
             {
               "date": "2026-12-21",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
               "overall": null,
               "rank": null,
               "light": "sin_dato"
@@ -3126,6 +3486,12 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
             }
           ],
           "change": null
@@ -3146,6 +3512,12 @@
               "overall": null,
               "rank": null,
               "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
             }
           ],
           "change": null
@@ -3163,6 +3535,12 @@
             },
             {
               "date": "2026-12-21",
+              "overall": null,
+              "rank": null,
+              "light": "sin_dato"
+            },
+            {
+              "date": "2026-12-28",
               "overall": null,
               "rank": null,
               "light": "sin_dato"
